@@ -1,0 +1,119 @@
+[
+  {
+    "instance": "graph__10-1000-0.10-02_13",
+    "method": "Quinton Benders",
+    "allocation": {
+      "a0": "proc_1",
+      "a1": "proc_1",
+      "a2": "proc_0",
+      "a3": "proc_0",
+      "a4": "proc_1",
+      "a5": "proc_0",
+      "a6": "proc_0",
+      "a7": "proc_0",
+      "a8": "proc_1",
+      "a9": "proc_0"
+    },
+    "source": "https://raw.githubusercontent.com/TUE-EE-ES/APSP-toolset/9ca72948db1526b48f63e0b614164e73d7c769f9/benchmark/results/graph__10-1000-0.10-02_13/graph__10-1000-0.10-02_13_Quinton_Benders_master.txt"
+  },
+  {
+    "instance": "graph__10-1000-0.10-02_8",
+    "method": "Bounded Benders",
+    "allocation": {
+      "a0": "proc_1",
+      "a1": "proc_0",
+      "a2": "proc_1",
+      "a3": "proc_1",
+      "a4": "proc_0",
+      "a5": "proc_0",
+      "a6": "proc_0",
+      "a7": "proc_0",
+      "a8": "proc_1",
+      "a9": "proc_1"
+    },
+    "source": "https://raw.githubusercontent.com/TUE-EE-ES/APSP-toolset/9ca72948db1526b48f63e0b614164e73d7c769f9/benchmark/results/graph__10-1000-0.10-02_8/graph__10-1000-0.10-02_8_Bounded_Benders_master.txt"
+  },
+  {
+    "instance": "graph__10-1000-0.10-03_10",
+    "method": "Bounded Quinton Benders",
+    "allocation": {
+      "a0": "proc_2",
+      "a1": "proc_0",
+      "a2": "proc_1",
+      "a3": "proc_2",
+      "a4": "proc_0",
+      "a5": "proc_0",
+      "a6": "proc_2",
+      "a7": "proc_2",
+      "a8": "proc_1",
+      "a9": "proc_1"
+    },
+    "source": "https://raw.githubusercontent.com/TUE-EE-ES/APSP-toolset/9ca72948db1526b48f63e0b614164e73d7c769f9/benchmark/results/graph__10-1000-0.10-03_10/graph__10-1000-0.10-03_10_Bounded_Quinton_Benders_master.txt"
+  },
+  {
+    "instance": "graph__15-1000-0.10-02_6",
+    "method": "Bounded Benders",
+    "allocation": {
+      "a0": "proc_1",
+      "a1": "proc_1",
+      "a2": "proc_0",
+      "a3": "proc_1",
+      "a4": "proc_1",
+      "a5": "proc_0",
+      "a6": "proc_1",
+      "a7": "proc_0",
+      "a8": "proc_0",
+      "a9": "proc_0",
+      "a10": "proc_1",
+      "a11": "proc_1",
+      "a12": "proc_1",
+      "a13": "proc_0",
+      "a14": "proc_1"
+    },
+    "source": "https://raw.githubusercontent.com/TUE-EE-ES/APSP-toolset/9ca72948db1526b48f63e0b614164e73d7c769f9/benchmark/results/graph__15-1000-0.10-02_6/graph__15-1000-0.10-02_6_Bounded_Benders_master.txt"
+  },
+  {
+    "instance": "graph__15-1000-0.10-03_5",
+    "method": "Bounded Quinton Benders",
+    "allocation": {
+      "a0": "proc_2",
+      "a1": "proc_0",
+      "a2": "proc_1",
+      "a3": "proc_2",
+      "a4": "proc_1",
+      "a5": "proc_1",
+      "a6": "proc_1",
+      "a7": "proc_1",
+      "a8": "proc_0",
+      "a9": "proc_2",
+      "a10": "proc_2",
+      "a11": "proc_1",
+      "a12": "proc_0",
+      "a13": "proc_1",
+      "a14": "proc_0"
+    },
+    "source": "https://raw.githubusercontent.com/TUE-EE-ES/APSP-toolset/9ca72948db1526b48f63e0b614164e73d7c769f9/benchmark/results/graph__15-1000-0.10-03_5/graph__15-1000-0.10-03_5_Bounded_Quinton_Benders_master.txt"
+  },
+  {
+    "instance": "graph__15-1000-0.10-04_14",
+    "method": "Bounded Quinton Benders",
+    "allocation": {
+      "a0": "proc_0",
+      "a1": "proc_3",
+      "a2": "proc_2",
+      "a3": "proc_2",
+      "a4": "proc_2",
+      "a5": "proc_2",
+      "a6": "proc_1",
+      "a7": "proc_3",
+      "a8": "proc_3",
+      "a9": "proc_3",
+      "a10": "proc_2",
+      "a11": "proc_1",
+      "a12": "proc_0",
+      "a13": "proc_1",
+      "a14": "proc_3"
+    },
+    "source": "https://raw.githubusercontent.com/TUE-EE-ES/APSP-toolset/9ca72948db1526b48f63e0b614164e73d7c769f9/benchmark/results/graph__15-1000-0.10-04_14/graph__15-1000-0.10-04_14_Bounded_Quinton_Benders_master.txt"
+  }
+]

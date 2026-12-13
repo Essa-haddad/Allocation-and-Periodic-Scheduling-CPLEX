@@ -1,0 +1,696 @@
+instance,method,issue,rounded_issue,text_rechecked,text_master_issue,status
+graph__10-1000-0.10-02_0,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_0,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_0,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_0,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_0,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_0,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_1,Quinton Monolithic,,,False,,time_limit
+graph__10-1000-0.10-02_1,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_1,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_1,Quinton Benders,,,False,,time_limit
+graph__10-1000-0.10-02_1,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_1,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_10,Quinton Monolithic,,,False,,time_limit
+graph__10-1000-0.10-02_10,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_10,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_10,Quinton Benders,,,False,,deviating_objective
+graph__10-1000-0.10-02_10,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_10,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_11,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_11,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_11,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_11,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_11,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_11,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_12,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_12,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_12,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_12,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_12,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_12,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_13,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_13,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_13,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_13,Quinton Benders,Overlap a1[0] and a3[0] on proc_0 by 505,Overlap a1[0] and a3[0] on proc_0 by 505,True,,optimal
+graph__10-1000-0.10-02_13,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_13,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_14,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_14,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_14,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_14,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_14,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_15,Quinton Monolithic,,,False,,time_limit
+graph__10-1000-0.10-02_15,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_15,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_15,Quinton Benders,,,False,,time_limit
+graph__10-1000-0.10-02_15,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_15,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_16,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_16,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_16,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_16,Quinton Benders,"Dependency a1 -> a2, depth 0","Dependency a1 -> a2, depth 0",False,,time_limit
+graph__10-1000-0.10-02_16,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_16,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_17,Quinton Monolithic,,,False,,time_limit
+graph__10-1000-0.10-02_17,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_17,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_17,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_17,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_18,Quinton Monolithic,Overlap a0[0] and a5[0] on proc_1 by 2.33529,Overlap a0[0] and a5[0] on proc_1 by 3,False,,constraint_violation
+graph__10-1000-0.10-02_18,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_18,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_18,Quinton Benders,,,False,,deviating_objective
+graph__10-1000-0.10-02_18,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_18,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_19,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_19,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_19,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_19,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_19,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_19,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_2,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_2,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_2,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_2,Quinton Benders,"Dependency a6 -> a3, depth 0","Dependency a6 -> a3, depth 0",False,,time_limit
+graph__10-1000-0.10-02_2,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_2,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_3,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_3,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_3,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_3,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_3,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_3,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_4,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_4,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_4,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_4,Quinton Benders,,,False,,deviating_objective
+graph__10-1000-0.10-02_4,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_4,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_5,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_5,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_5,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_5,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_5,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_5,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_6,Quinton Monolithic,Overlap a1[-1260] and a8[0] on proc_1 by 0.0081547,Overlap a2[-1260] and a9[0] on proc_1 by 22,False,,constraint_violation
+graph__10-1000-0.10-02_6,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_6,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_6,Quinton Benders,"Dependency a1 -> a0, depth 0","Dependency a1 -> a0, depth 0",False,,time_limit
+graph__10-1000-0.10-02_6,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_6,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_7,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_7,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_7,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_7,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_7,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_7,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-02_8,Quinton Monolithic,Overlap a4[0] and a5[0] on proc_0 by 0.526601,Overlap a2[2] and a3[0] on proc_1 by 1,False,,constraint_violation
+graph__10-1000-0.10-02_8,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_8,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_8,Bounded Benders,Overlap a0[0] and a7[0] on proc_0 by 537,Overlap a0[0] and a7[0] on proc_0 by 537,True,,optimal
+graph__10-1000-0.10-02_8,Bounded Quinton Benders,"Dependency a2 -> a0, depth 1","Dependency a2 -> a0, depth 1",False,,time_limit
+graph__10-1000-0.10-02_9,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_9,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_9,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-02_9,Quinton Benders,Overlap a0[2] and a7[0] on proc_0 by 647,Overlap a0[2] and a7[0] on proc_0 by 647,False,,time_limit
+graph__10-1000-0.10-02_9,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-02_9,Bounded Quinton Benders,"Dependency a6 -> a7, depth 0","Dependency a6 -> a7, depth 0",False,,time_limit
+graph__10-1000-0.10-03_0,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_0,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_0,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_0,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_0,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_0,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_1,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_1,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_1,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_1,Quinton Benders,,,False,,deviating_objective
+graph__10-1000-0.10-03_1,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_1,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_10,Quinton Monolithic,"Dependency a2 -> a1, depth 0","Dependency a0 -> a4, depth 1",False,,constraint_violation
+graph__10-1000-0.10-03_10,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_10,Bounded Quinton Monolithic,"Dependency a1 -> a0, depth 0",,False,,optimal
+graph__10-1000-0.10-03_10,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_10,Bounded Quinton Benders,"Dependency a7 -> a9, depth 0","Dependency a7 -> a9, depth 0",True,,optimal
+graph__10-1000-0.10-03_11,Quinton Monolithic,Overlap a2[0] and a9[0] on proc_1 by 1.04218,Overlap a2[0] and a9[0] on proc_1 by 1,False,,constraint_violation
+graph__10-1000-0.10-03_11,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_11,Bounded Quinton Monolithic,Overlap a2[0] and a9[0] on proc_1 by 1.04218,Overlap a2[0] and a9[0] on proc_1 by 1,False,,constraint_violation
+graph__10-1000-0.10-03_11,Quinton Benders,"Dependency a5 -> a6, depth 0","Dependency a5 -> a6, depth 0",False,,time_limit
+graph__10-1000-0.10-03_11,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_11,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_12,Quinton Monolithic,,,False,,deviating_objective
+graph__10-1000-0.10-03_12,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_12,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_12,Quinton Benders,"Dependency a0 -> a2, depth 0","Dependency a0 -> a2, depth 0",False,,time_limit
+graph__10-1000-0.10-03_12,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_12,Bounded Quinton Benders,,,False,,deviating_objective
+graph__10-1000-0.10-03_13,Quinton Monolithic,,,False,,deviating_objective
+graph__10-1000-0.10-03_13,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_13,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_13,Quinton Benders,,,False,,deviating_objective
+graph__10-1000-0.10-03_13,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_13,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_14,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_14,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_14,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_14,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_14,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_14,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_15,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_15,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_15,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_15,Quinton Benders,"Dependency a6 -> a1, depth 1","Dependency a6 -> a1, depth 1",False,,time_limit
+graph__10-1000-0.10-03_15,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_15,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_16,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_16,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_16,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_16,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_16,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_16,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_17,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_17,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_17,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_17,Quinton Benders,Overlap a1[0] and a6[0] on proc_0 by 210,Overlap a1[0] and a6[0] on proc_0 by 210,False,,time_limit
+graph__10-1000-0.10-03_17,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_17,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_18,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_18,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_18,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_18,Quinton Benders,,,False,,solve_error
+graph__10-1000-0.10-03_18,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_18,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_19,Quinton Monolithic,,,False,,time_limit
+graph__10-1000-0.10-03_19,Bounded Monolithic,,,False,,time_limit
+graph__10-1000-0.10-03_19,Bounded Quinton Monolithic,"Dependency a5 -> a6, depth 1",,False,,time_limit
+graph__10-1000-0.10-03_19,Quinton Benders,"Dependency a5 -> a6, depth 1","Dependency a5 -> a6, depth 1",False,,constraint_violation
+graph__10-1000-0.10-03_19,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_19,Bounded Quinton Benders,"Dependency a2 -> a9, depth 0","Dependency a2 -> a9, depth 0",False,,time_limit
+graph__10-1000-0.10-03_2,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_2,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_2,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_2,Quinton Benders,"Dependency a0 -> a7, depth 0",Overlap a3[-1000000593] and a8[0] on proc_1 by 115,False,,constraint_violation
+graph__10-1000-0.10-03_2,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_2,Bounded Quinton Benders,,,False,,deviating_objective
+graph__10-1000-0.10-03_3,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_3,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_3,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_3,Quinton Benders,"Dependency a3 -> a0, depth 0","Dependency a3 -> a0, depth 0",False,,time_limit
+graph__10-1000-0.10-03_3,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_3,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_4,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_4,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_4,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_4,Quinton Benders,Overlap a0[2] and a4[0] on proc_0 by 438,Overlap a0[2] and a4[0] on proc_0 by 438,False,,time_limit
+graph__10-1000-0.10-03_4,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_4,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_5,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_5,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_5,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_5,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_5,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_5,Bounded Quinton Benders,"Dependency a1 -> a0, depth 0","Dependency a1 -> a0, depth 0",False,,deviating_objective
+graph__10-1000-0.10-03_6,Quinton Monolithic,Overlap a1[0] and a5[0] on proc_0 by 4,Overlap a1[0] and a5[0] on proc_0 by 4,False,,constraint_violation
+graph__10-1000-0.10-03_6,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_6,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_6,Quinton Benders,"Dependency a2 -> a9, depth 1","Dependency a2 -> a9, depth 1",False,,time_limit
+graph__10-1000-0.10-03_6,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_6,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_7,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_7,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_7,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_7,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_7,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_7,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_8,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_8,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_8,Bounded Quinton Monolithic,,,False,,deviating_objective
+graph__10-1000-0.10-03_8,Quinton Benders,,,False,,deviating_objective
+graph__10-1000-0.10-03_8,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_8,Bounded Quinton Benders,,,False,,deviating_objective
+graph__10-1000-0.10-03_9,Quinton Monolithic,"Dependency a1 -> a0, depth 1",,False,,optimal
+graph__10-1000-0.10-03_9,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-03_9,Bounded Quinton Monolithic,"Dependency a1 -> a0, depth 1",,False,,optimal
+graph__10-1000-0.10-03_9,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-03_9,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-03_9,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_0,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_0,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_0,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_0,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_0,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_0,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_1,Quinton Monolithic,Overlap a6[1] and a8[0] on proc_0 by 0.00792546,,False,,time_limit
+graph__10-1000-0.10-04_1,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_1,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_1,Quinton Benders,,,False,,solve_error
+graph__10-1000-0.10-04_1,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_1,Bounded Quinton Benders,"Dependency a5 -> a0, depth 0","Dependency a5 -> a0, depth 0",False,,constraint_violation
+graph__10-1000-0.10-04_10,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_10,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_10,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_10,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_10,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_10,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_11,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_11,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_11,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_11,Quinton Benders,"Dependency a4 -> a0, depth 0","Dependency a4 -> a0, depth 0",False,,time_limit
+graph__10-1000-0.10-04_11,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_11,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_12,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_12,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_12,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_12,Quinton Benders,"Dependency a2 -> a5, depth 0","Dependency a2 -> a5, depth 0",False,,time_limit
+graph__10-1000-0.10-04_12,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_12,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_13,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_13,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_13,Bounded Quinton Monolithic,,,False,,deviating_objective
+graph__10-1000-0.10-04_13,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_13,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_14,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_14,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_14,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_14,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_14,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_14,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_15,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_15,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_15,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_15,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_15,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_15,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_16,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_16,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_16,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_16,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_16,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_16,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_17,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_17,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_17,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_17,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_17,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_17,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_18,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_18,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_18,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_18,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_18,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_19,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_19,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_19,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_19,Quinton Benders,"Dependency a4 -> a2, depth 1","Dependency a4 -> a2, depth 1",False,,time_limit
+graph__10-1000-0.10-04_19,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_19,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_2,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_2,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_2,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_2,Quinton Benders,,,False,,solve_error
+graph__10-1000-0.10-04_2,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_2,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_3,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_3,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_3,Bounded Quinton Monolithic,,,False,,deviating_objective
+graph__10-1000-0.10-04_3,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_3,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_3,Bounded Quinton Benders,,,False,,deviating_objective
+graph__10-1000-0.10-04_4,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_4,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_4,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_4,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_4,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_4,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_5,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_5,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_5,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_5,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_5,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_5,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_6,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_6,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_6,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_6,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_6,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_6,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_7,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_7,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_7,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_7,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_7,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_8,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_8,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_8,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_8,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_8,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_8,Bounded Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_9,Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_9,Bounded Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_9,Bounded Quinton Monolithic,,,False,,optimal
+graph__10-1000-0.10-04_9,Quinton Benders,,,False,,optimal
+graph__10-1000-0.10-04_9,Bounded Benders,,,False,,optimal
+graph__10-1000-0.10-04_9,Bounded Quinton Benders,,,False,,optimal
+graph__15-1000-0.10-02_0,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_0,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_0,Bounded Quinton Monolithic,,,False,,deviating_objective
+graph__15-1000-0.10-02_0,Quinton Benders,,,False,,deviating_objective
+graph__15-1000-0.10-02_0,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-02_0,Bounded Quinton Benders,,,False,,deviating_objective
+graph__15-1000-0.10-02_1,Quinton Monolithic,Overlap a5[0] and a14[0] on proc_1 by 0.0157458,,False,,optimal
+graph__15-1000-0.10-02_1,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_1,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_1,Quinton Benders,"Dependency a8 -> a2, depth 0","Dependency a8 -> a2, depth 0",False,,time_limit
+graph__15-1000-0.10-02_1,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-02_1,Bounded Quinton Benders,"Dependency a0 -> a3, depth 0","Dependency a0 -> a3, depth 0",False,,time_limit
+graph__15-1000-0.10-02_10,Quinton Monolithic,,,False,,deviating_objective
+graph__15-1000-0.10-02_10,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_10,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_10,Quinton Benders,,,False,,optimal
+graph__15-1000-0.10-02_10,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-02_10,Bounded Quinton Benders,,,False,,optimal
+graph__15-1000-0.10-02_11,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_11,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_11,Bounded Quinton Monolithic,,,False,,deviating_objective
+graph__15-1000-0.10-02_11,Quinton Benders,,,False,,deviating_objective
+graph__15-1000-0.10-02_11,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-02_11,Bounded Quinton Benders,,,False,,optimal
+graph__15-1000-0.10-02_12,Quinton Monolithic,"Dependency a10 -> a8, depth 0",Overlap a5[0] and a11[0] on proc_1 by 2,False,,constraint_violation
+graph__15-1000-0.10-02_12,Bounded Monolithic,,,False,,time_limit
+graph__15-1000-0.10-02_12,Bounded Quinton Monolithic,,,False,,time_limit
+graph__15-1000-0.10-02_12,Bounded Benders,,,False,,time_limit
+graph__15-1000-0.10-02_12,Bounded Quinton Benders,"Dependency a5 -> a6, depth 0","Dependency a5 -> a6, depth 0",False,,time_limit
+graph__15-1000-0.10-02_13,Quinton Monolithic,,,False,,time_limit
+graph__15-1000-0.10-02_13,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_13,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_13,Bounded Benders,"Dependency a9 -> a11, depth 0","Dependency a9 -> a11, depth 0",False,,time_limit
+graph__15-1000-0.10-02_13,Bounded Quinton Benders,"Dependency a0 -> a2, depth 2","Dependency a0 -> a2, depth 2",False,,time_limit
+graph__15-1000-0.10-02_14,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_14,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_14,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_14,Quinton Benders,"Dependency a2 -> a0, depth 0","Dependency a2 -> a0, depth 0",False,,time_limit
+graph__15-1000-0.10-02_14,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-02_14,Bounded Quinton Benders,"Dependency a12 -> a1, depth 0","Dependency a12 -> a1, depth 0",False,,time_limit
+graph__15-1000-0.10-02_15,Quinton Monolithic,Overlap a4[0] and a9[0] on proc_1 by 3.65806,Overlap a4[0] and a9[0] on proc_1 by 4,False,,constraint_violation
+graph__15-1000-0.10-02_15,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_15,Bounded Quinton Monolithic,,,False,,deviating_objective
+graph__15-1000-0.10-02_15,Quinton Benders,,,False,,optimal
+graph__15-1000-0.10-02_15,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-02_15,Bounded Quinton Benders,,,False,,deviating_objective
+graph__15-1000-0.10-02_16,Quinton Monolithic,Overlap a2[0] and a5[0] on proc_0 by 3.33045,Overlap a2[0] and a5[0] on proc_0 by 3,False,,constraint_violation
+graph__15-1000-0.10-02_16,Bounded Monolithic,,,False,,time_limit
+graph__15-1000-0.10-02_16,Bounded Quinton Monolithic,Overlap a5[0] and a6[0] on proc_0 by 5,Overlap a5[0] and a6[0] on proc_0 by 5,False,,constraint_violation
+graph__15-1000-0.10-02_16,Bounded Benders,"Dependency a3 -> a6, depth 0","Dependency a3 -> a6, depth 0",False,,time_limit
+graph__15-1000-0.10-02_16,Bounded Quinton Benders,"Dependency a6 -> a4, depth 0","Dependency a6 -> a4, depth 0",False,,time_limit
+graph__15-1000-0.10-02_17,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_17,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_17,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_17,Quinton Benders,"Dependency a5 -> a8, depth 0","Dependency a5 -> a8, depth 0",False,,time_limit
+graph__15-1000-0.10-02_17,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-02_17,Bounded Quinton Benders,,,False,,optimal
+graph__15-1000-0.10-02_18,Quinton Monolithic,Overlap a5[0] and a8[0] on proc_0 by 4.02778,Overlap a5[0] and a8[0] on proc_0 by 4,False,,constraint_violation
+graph__15-1000-0.10-02_18,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_18,Bounded Quinton Monolithic,Overlap a1[-1] and a14[0] on proc_0 by 6,Overlap a1[-1] and a14[0] on proc_0 by 6,False,,constraint_violation
+graph__15-1000-0.10-02_18,Quinton Benders,"Dependency a14 -> a12, depth 0","Dependency a14 -> a12, depth 0",False,,time_limit
+graph__15-1000-0.10-02_18,Bounded Benders,"Dependency a6 -> a8, depth 0","Dependency a6 -> a8, depth 0",False,,time_limit
+graph__15-1000-0.10-02_18,Bounded Quinton Benders,"Dependency a2 -> a1, depth 0","Dependency a2 -> a1, depth 0",False,,time_limit
+graph__15-1000-0.10-02_19,Quinton Monolithic,Overlap a7[1] and a11[0] on proc_1 by 3,Overlap a7[1] and a11[0] on proc_1 by 3,False,,constraint_violation
+graph__15-1000-0.10-02_19,Bounded Monolithic,,,False,,time_limit
+graph__15-1000-0.10-02_19,Bounded Quinton Monolithic,Overlap a0[1] and a5[0] on proc_1 by 0.0304502,Overlap a0[1] and a9[0] on proc_1 by 3,False,,constraint_violation
+graph__15-1000-0.10-02_19,Quinton Benders,"Dependency a0 -> a1, depth 0","Dependency a0 -> a1, depth 0",False,,time_limit
+graph__15-1000-0.10-02_19,Bounded Benders,Overlap a9[-1] and a13[0] on proc_0 by 899,Overlap a9[-1] and a13[0] on proc_0 by 899,False,,time_limit
+graph__15-1000-0.10-02_19,Bounded Quinton Benders,"Dependency a0 -> a1, depth 0","Dependency a0 -> a1, depth 0",False,,time_limit
+graph__15-1000-0.10-02_2,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_2,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_2,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_2,Quinton Benders,Overlap a1[0] and a7[0] on proc_1 by 483,Overlap a1[0] and a7[0] on proc_1 by 483,False,,time_limit
+graph__15-1000-0.10-02_2,Bounded Benders,Overlap a0[0] and a12[0] on proc_1 by 709,Overlap a0[0] and a12[0] on proc_1 by 709,False,,time_limit
+graph__15-1000-0.10-02_2,Bounded Quinton Benders,Overlap a1[0] and a13[0] on proc_0 by 470,Overlap a1[0] and a13[0] on proc_0 by 470,False,,time_limit
+graph__15-1000-0.10-02_3,Quinton Monolithic,,,False,,time_limit
+graph__15-1000-0.10-02_3,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_3,Bounded Quinton Monolithic,Overlap a0[-2] and a8[0] on proc_1 by 0.00757718,,False,,optimal
+graph__15-1000-0.10-02_3,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-02_3,Bounded Quinton Benders,"Dependency a10 -> a12, depth 0","Dependency a10 -> a12, depth 0",False,,time_limit
+graph__15-1000-0.10-02_4,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_4,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_4,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_4,Quinton Benders,"Dependency a7 -> a11, depth 0","Dependency a7 -> a11, depth 0",False,,time_limit
+graph__15-1000-0.10-02_4,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-02_4,Bounded Quinton Benders,,,False,,optimal
+graph__15-1000-0.10-02_5,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_5,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_5,Bounded Quinton Monolithic,Overlap a4[0] and a7[0] on proc_1 by 0.0174088,,False,,deviating_objective
+graph__15-1000-0.10-02_5,Quinton Benders,,,False,,deviating_objective
+graph__15-1000-0.10-02_5,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-02_5,Bounded Quinton Benders,"Dependency a5 -> a4, depth 0","Dependency a5 -> a4, depth 0",False,,time_limit
+graph__15-1000-0.10-02_6,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_6,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_6,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_6,Quinton Benders,"Dependency a13 -> a7, depth 1","Dependency a13 -> a7, depth 1",False,,time_limit
+graph__15-1000-0.10-02_6,Bounded Benders,Overlap a12[0] and a13[0] on proc_1 by 726,Overlap a12[0] and a13[0] on proc_1 by 726,True,,optimal
+graph__15-1000-0.10-02_6,Bounded Quinton Benders,,,False,,optimal
+graph__15-1000-0.10-02_7,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_7,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_7,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_7,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-02_7,Bounded Quinton Benders,Overlap a1[0] and a9[0] on proc_0 by 146,Overlap a1[0] and a9[0] on proc_0 by 146,False,,time_limit
+graph__15-1000-0.10-02_8,Quinton Monolithic,Overlap a4[0] and a14[0] on proc_1 by 2.79479,Overlap a4[0] and a14[0] on proc_1 by 3,False,,constraint_violation
+graph__15-1000-0.10-02_8,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_8,Bounded Quinton Monolithic,"Dependency a11 -> a14, depth 1",,False,,optimal
+graph__15-1000-0.10-02_8,Quinton Benders,"Dependency a4 -> a7, depth 0","Dependency a4 -> a7, depth 0",False,,time_limit
+graph__15-1000-0.10-02_8,Bounded Benders,"Dependency a2 -> a9, depth 0","Dependency a2 -> a9, depth 0",False,,time_limit
+graph__15-1000-0.10-02_8,Bounded Quinton Benders,Overlap a1[0] and a7[0] on proc_0 by 151,Overlap a1[0] and a7[0] on proc_0 by 151,False,,time_limit
+graph__15-1000-0.10-02_9,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_9,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_9,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-02_9,Quinton Benders,"Dependency a6 -> a5, depth 1","Dependency a6 -> a5, depth 1",False,,time_limit
+graph__15-1000-0.10-02_9,Bounded Benders,"Dependency a12 -> a2, depth 0","Dependency a12 -> a2, depth 0",False,,time_limit
+graph__15-1000-0.10-02_9,Bounded Quinton Benders,"Dependency a1 -> a0, depth 0","Dependency a1 -> a0, depth 0",False,,time_limit
+graph__15-1000-0.10-03_0,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_0,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_0,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_0,Quinton Benders,"Dependency a2 -> a0, depth 2","Dependency a2 -> a0, depth 2",False,,time_limit
+graph__15-1000-0.10-03_0,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-03_0,Bounded Quinton Benders,"Dependency a9 -> a8, depth 0","Dependency a9 -> a8, depth 0",False,,time_limit
+graph__15-1000-0.10-03_1,Quinton Monolithic,,,False,,deviating_objective
+graph__15-1000-0.10-03_1,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_1,Bounded Quinton Monolithic,,,False,,deviating_objective
+graph__15-1000-0.10-03_1,Quinton Benders,"Dependency a8 -> a6, depth 0","Dependency a8 -> a6, depth 0",False,,time_limit
+graph__15-1000-0.10-03_1,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-03_1,Bounded Quinton Benders,,,False,,deviating_objective
+graph__15-1000-0.10-03_10,Quinton Monolithic,,,False,,time_limit
+graph__15-1000-0.10-03_10,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_10,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_10,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-03_10,Bounded Quinton Benders,"Dependency a8 -> a0, depth 0","Dependency a8 -> a0, depth 0",False,,time_limit
+graph__15-1000-0.10-03_11,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_11,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_11,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_11,Quinton Benders,"Dependency a3 -> a6, depth 1","Dependency a3 -> a6, depth 1",False,,time_limit
+graph__15-1000-0.10-03_11,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-03_11,Bounded Quinton Benders,"Dependency a10 -> a7, depth 0","Dependency a10 -> a7, depth 0",False,,time_limit
+graph__15-1000-0.10-03_12,Quinton Monolithic,,,False,,time_limit
+graph__15-1000-0.10-03_12,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_12,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_12,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-03_12,Bounded Quinton Benders,"Dependency a0 -> a3, depth 0","Dependency a0 -> a3, depth 0",False,,time_limit
+graph__15-1000-0.10-03_13,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_13,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_13,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_13,Quinton Benders,"Dependency a1 -> a12, depth 0","Dependency a1 -> a12, depth 0",False,,time_limit
+graph__15-1000-0.10-03_13,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-03_13,Bounded Quinton Benders,,,False,,deviating_objective
+graph__15-1000-0.10-03_14,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_14,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_14,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_14,Quinton Benders,"Dependency a7 -> a2, depth 0","Dependency a7 -> a2, depth 0",False,,time_limit
+graph__15-1000-0.10-03_14,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-03_14,Bounded Quinton Benders,"Dependency a3 -> a9, depth 0","Dependency a3 -> a9, depth 0",False,,time_limit
+graph__15-1000-0.10-03_15,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_15,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_15,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_15,Quinton Benders,"Dependency a0 -> a9, depth 0","Dependency a0 -> a9, depth 0",False,,time_limit
+graph__15-1000-0.10-03_15,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-03_15,Bounded Quinton Benders,"Dependency a1 -> a0, depth 0","Dependency a1 -> a0, depth 0",False,,time_limit
+graph__15-1000-0.10-03_16,Quinton Monolithic,,,False,,deviating_objective
+graph__15-1000-0.10-03_16,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_16,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_16,Quinton Benders,,,False,,deviating_objective
+graph__15-1000-0.10-03_16,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-03_16,Bounded Quinton Benders,,,False,,optimal
+graph__15-1000-0.10-03_17,Quinton Monolithic,,,False,,time_limit
+graph__15-1000-0.10-03_17,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_17,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_17,Bounded Benders,"Dependency a0 -> a6, depth 0","Dependency a0 -> a6, depth 0",False,,time_limit
+graph__15-1000-0.10-03_17,Bounded Quinton Benders,"Dependency a3 -> a2, depth 0","Dependency a3 -> a2, depth 0",False,,time_limit
+graph__15-1000-0.10-03_18,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_18,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_18,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_18,Quinton Benders,"Dependency a3 -> a0, depth 0","Dependency a3 -> a0, depth 0",False,,time_limit
+graph__15-1000-0.10-03_18,Bounded Benders,"Dependency a4 -> a2, depth 0","Dependency a4 -> a2, depth 0",False,,time_limit
+graph__15-1000-0.10-03_18,Bounded Quinton Benders,"Dependency a5 -> a13, depth 0","Dependency a5 -> a13, depth 0",False,,time_limit
+graph__15-1000-0.10-03_19,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_19,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_19,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_19,Quinton Benders,,,False,,solve_error
+graph__15-1000-0.10-03_19,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-03_19,Bounded Quinton Benders,"Dependency a5 -> a9, depth 0","Dependency a5 -> a9, depth 0",False,,time_limit
+graph__15-1000-0.10-03_2,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_2,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_2,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_2,Quinton Benders,"Dependency a4 -> a2, depth 0","Dependency a4 -> a2, depth 0",False,,time_limit
+graph__15-1000-0.10-03_2,Bounded Benders,"Dependency a0 -> a3, depth 0","Dependency a0 -> a3, depth 0",False,,time_limit
+graph__15-1000-0.10-03_2,Bounded Quinton Benders,"Dependency a1 -> a0, depth 0","Dependency a1 -> a0, depth 0",False,,time_limit
+graph__15-1000-0.10-03_3,Quinton Monolithic,,,False,,time_limit
+graph__15-1000-0.10-03_3,Bounded Monolithic,,,False,,time_limit
+graph__15-1000-0.10-03_3,Bounded Quinton Monolithic,,,False,,time_limit
+graph__15-1000-0.10-03_3,Quinton Benders,"Dependency a6 -> a4, depth 0",Overlap a3[-999997099] and a8[0] on proc_0 by 521,False,,constraint_violation
+graph__15-1000-0.10-03_3,Bounded Benders,"Dependency a4 -> a1, depth 0","Dependency a4 -> a1, depth 0",False,,time_limit
+graph__15-1000-0.10-03_3,Bounded Quinton Benders,"Dependency a8 -> a0, depth 0","Dependency a8 -> a0, depth 0",False,,time_limit
+graph__15-1000-0.10-03_4,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_4,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_4,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_4,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-03_4,Bounded Quinton Benders,"Dependency a9 -> a10, depth 0","Dependency a9 -> a10, depth 0",False,,time_limit
+graph__15-1000-0.10-03_5,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_5,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_5,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_5,Quinton Benders,,,False,,solve_error
+graph__15-1000-0.10-03_5,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-03_5,Bounded Quinton Benders,"Dependency a10 -> a8, depth 0","Dependency a10 -> a8, depth 0",True,,optimal
+graph__15-1000-0.10-03_6,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_6,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_6,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_6,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-03_6,Bounded Quinton Benders,"Dependency a1 -> a0, depth 0","Dependency a1 -> a0, depth 0",False,,time_limit
+graph__15-1000-0.10-03_7,Quinton Monolithic,"Dependency a12 -> a8, depth 0",,False,,time_limit
+graph__15-1000-0.10-03_7,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_7,Bounded Quinton Monolithic,,,False,,time_limit
+graph__15-1000-0.10-03_7,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-03_7,Bounded Quinton Benders,"Dependency a2 -> a0, depth 0","Dependency a2 -> a0, depth 0",False,,time_limit
+graph__15-1000-0.10-03_8,Quinton Monolithic,,,False,,time_limit
+graph__15-1000-0.10-03_8,Bounded Monolithic,,,False,,time_limit
+graph__15-1000-0.10-03_8,Bounded Quinton Monolithic,,,False,,time_limit
+graph__15-1000-0.10-03_8,Bounded Benders,"Dependency a2 -> a0, depth 0","Dependency a2 -> a0, depth 0",False,,time_limit
+graph__15-1000-0.10-03_8,Bounded Quinton Benders,"Dependency a8 -> a9, depth 0","Dependency a8 -> a9, depth 0",False,,time_limit
+graph__15-1000-0.10-03_9,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_9,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_9,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-03_9,Quinton Benders,"Dependency a8 -> a10, depth 0","Dependency a8 -> a10, depth 0",False,,time_limit
+graph__15-1000-0.10-03_9,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-03_9,Bounded Quinton Benders,,,False,,optimal
+graph__15-1000-0.10-04_0,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_0,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_0,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_0,Quinton Benders,"Dependency a9 -> a11, depth 0","Dependency a9 -> a11, depth 0",False,,time_limit
+graph__15-1000-0.10-04_0,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-04_0,Bounded Quinton Benders,,,False,,deviating_objective
+graph__15-1000-0.10-04_1,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_1,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_1,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_1,Quinton Benders,"Dependency a0 -> a2, depth 0","Dependency a0 -> a2, depth 0",False,,time_limit
+graph__15-1000-0.10-04_1,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-04_1,Bounded Quinton Benders,"Dependency a6 -> a7, depth 0","Dependency a6 -> a7, depth 0",False,,time_limit
+graph__15-1000-0.10-04_10,Quinton Monolithic,,"Dependency a3 -> a6, depth 1",False,,constraint_violation
+graph__15-1000-0.10-04_10,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_10,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_10,Bounded Benders,"Dependency a4 -> a2, depth 0","Dependency a4 -> a2, depth 0",False,,time_limit
+graph__15-1000-0.10-04_11,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_11,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_11,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_11,Quinton Benders,"Dependency a0 -> a1, depth 1","Dependency a0 -> a1, depth 1",False,,time_limit
+graph__15-1000-0.10-04_11,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-04_11,Bounded Quinton Benders,,,False,,optimal
+graph__15-1000-0.10-04_12,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_12,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_12,Bounded Quinton Monolithic,,,False,,deviating_objective
+graph__15-1000-0.10-04_12,Quinton Benders,"Dependency a2 -> a1, depth 0","Dependency a2 -> a1, depth 0",False,,time_limit
+graph__15-1000-0.10-04_12,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-04_12,Bounded Quinton Benders,,,False,,optimal
+graph__15-1000-0.10-04_13,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_13,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_13,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_13,Quinton Benders,"Dependency a2 -> a0, depth 0","Dependency a2 -> a0, depth 0",False,,time_limit
+graph__15-1000-0.10-04_13,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-04_14,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_14,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_14,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_14,Quinton Benders,Overlap a8[999998713] and a13[0] on proc_1 by 0.000976562,,False,,solve_error
+graph__15-1000-0.10-04_14,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-04_14,Bounded Quinton Benders,"Dependency a3 -> a1, depth 1","Dependency a3 -> a1, depth 1",True,,optimal
+graph__15-1000-0.10-04_15,Quinton Monolithic,,,False,,time_limit
+graph__15-1000-0.10-04_15,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_15,Bounded Quinton Monolithic,,,False,,time_limit
+graph__15-1000-0.10-04_15,Bounded Benders,Overlap a0[0] and a2[0] on proc_1 by 233,Overlap a0[0] and a2[0] on proc_1 by 233,False,,time_limit
+graph__15-1000-0.10-04_15,Bounded Quinton Benders,"Dependency a0 -> a1, depth 1","Dependency a0 -> a1, depth 1",False,,time_limit
+graph__15-1000-0.10-04_16,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_16,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_16,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_16,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-04_16,Bounded Quinton Benders,,,False,,optimal
+graph__15-1000-0.10-04_17,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_17,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_17,Bounded Quinton Monolithic,,,False,,deviating_objective
+graph__15-1000-0.10-04_17,Quinton Benders,"Dependency a11 -> a6, depth 0","Dependency a11 -> a6, depth 0",False,,deviating_objective
+graph__15-1000-0.10-04_17,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-04_17,Bounded Quinton Benders,,,False,,deviating_objective
+graph__15-1000-0.10-04_18,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_18,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_18,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_18,Quinton Benders,Overlap a1[-2] and a10[0] on proc_1 by 532,Overlap a1[-2] and a10[0] on proc_1 by 532,False,,time_limit
+graph__15-1000-0.10-04_18,Bounded Benders,"Dependency a1 -> a0, depth 1","Dependency a1 -> a0, depth 1",False,,time_limit
+graph__15-1000-0.10-04_18,Bounded Quinton Benders,"Dependency a2 -> a1, depth 0","Dependency a2 -> a1, depth 0",False,,time_limit
+graph__15-1000-0.10-04_19,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_19,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_19,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_19,Quinton Benders,"Dependency a2 -> a1, depth 0",Overlap a1[999999750] and a11[0] on proc_1 by 687,False,,constraint_violation
+graph__15-1000-0.10-04_19,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-04_19,Bounded Quinton Benders,"Dependency a1 -> a5, depth 0","Dependency a1 -> a5, depth 0",False,,time_limit
+graph__15-1000-0.10-04_2,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_2,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_2,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_2,Quinton Benders,"Dependency a7 -> a13, depth 0","Dependency a7 -> a13, depth 0",False,,time_limit
+graph__15-1000-0.10-04_2,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-04_2,Bounded Quinton Benders,"Dependency a8 -> a5, depth 0","Dependency a8 -> a5, depth 0",False,,time_limit
+graph__15-1000-0.10-04_3,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_3,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_3,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_3,Quinton Benders,Overlap a6[999999999] and a13[0] on proc_2 by 0.000976562,,False,,solve_error
+graph__15-1000-0.10-04_3,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-04_3,Bounded Quinton Benders,,,False,,optimal
+graph__15-1000-0.10-04_4,Quinton Monolithic,Overlap a3[2] and a5[0] on proc_0 by 1,Overlap a3[2] and a5[0] on proc_0 by 1,False,,constraint_violation
+graph__15-1000-0.10-04_4,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_4,Bounded Quinton Monolithic,,Overlap a5[-10] and a13[0] on proc_3 by 5,False,,constraint_violation
+graph__15-1000-0.10-04_4,Quinton Benders,,,False,,solve_error
+graph__15-1000-0.10-04_4,Bounded Benders,"Dependency a0 -> a1, depth 1","Dependency a0 -> a1, depth 1",False,,time_limit
+graph__15-1000-0.10-04_4,Bounded Quinton Benders,"Dependency a8 -> a6, depth 1","Dependency a8 -> a6, depth 1",False,,time_limit
+graph__15-1000-0.10-04_5,Quinton Monolithic,,,False,,time_limit
+graph__15-1000-0.10-04_5,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_5,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_5,Quinton Benders,"Dependency a3 -> a1, depth 0","Dependency a3 -> a1, depth 0",False,,time_limit
+graph__15-1000-0.10-04_5,Bounded Benders,"Dependency a9 -> a2, depth 0","Dependency a9 -> a2, depth 0",False,,time_limit
+graph__15-1000-0.10-04_5,Bounded Quinton Benders,"Dependency a2 -> a0, depth 0","Dependency a2 -> a0, depth 0",False,,time_limit
+graph__15-1000-0.10-04_6,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_6,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_6,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_6,Quinton Benders,"Dependency a6 -> a9, depth 0","Dependency a6 -> a9, depth 0",False,,time_limit
+graph__15-1000-0.10-04_6,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-04_6,Bounded Quinton Benders,,,False,,optimal
+graph__15-1000-0.10-04_7,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_7,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_7,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_7,Quinton Benders,Overlap a1[0] and a4[0] on proc_3 by 519,Overlap a1[0] and a4[0] on proc_3 by 519,False,,time_limit
+graph__15-1000-0.10-04_7,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-04_7,Bounded Quinton Benders,,,False,,deviating_objective
+graph__15-1000-0.10-04_8,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_8,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_8,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_8,Bounded Benders,"Dependency a13 -> a8, depth 1","Dependency a13 -> a8, depth 1",False,,time_limit
+graph__15-1000-0.10-04_8,Bounded Quinton Benders,"Dependency a9 -> a2, depth 1","Dependency a9 -> a2, depth 1",False,,time_limit
+graph__15-1000-0.10-04_9,Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_9,Bounded Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_9,Bounded Quinton Monolithic,,,False,,optimal
+graph__15-1000-0.10-04_9,Quinton Benders,"Dependency a5 -> a7, depth 0","Dependency a5 -> a7, depth 0",False,,time_limit
+graph__15-1000-0.10-04_9,Bounded Benders,,,False,,optimal
+graph__15-1000-0.10-04_9,Bounded Quinton Benders,"Dependency a5 -> a7, depth 0","Dependency a5 -> a7, depth 0",False,,time_limit

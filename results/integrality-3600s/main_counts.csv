@@ -1,0 +1,8 @@
+method,Recorded,Reviewed,Inclusive,Archive,Additional
+Bounded Monolithic,108,109,109,114,0
+Bounded Benders,86,86,90,101,4
+Quinton Monolithic,85,85,85,85,0
+Quinton Benders,4,4,7,28,3
+Bounded Quinton Monolithic,103,104,104,99,0
+Bounded Quinton Benders,16,16,30,65,14
+Total,402,404,425,492,21

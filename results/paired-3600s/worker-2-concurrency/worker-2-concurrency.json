@@ -1,0 +1,4011 @@
+{
+  "created_utc": "2026-12-11T07:02:09.107992+00:00",
+  "host": {
+    "host": "Nader",
+    "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "physical_cores": 4,
+    "logical_cpus": 8,
+    "ram_gib": 31.73,
+    "python": "3.11.17",
+    "cplex": "22.2.0.0",
+    "docplex": "2.32.264",
+    "interpreter": "C:\\Users\\user\\Documents\\Codex\\APSP-Worker2\\.venv\\Scripts\\python.exe"
+  },
+  "settings": {
+    "release": "1.0.2",
+    "seed": 20261210,
+    "threads": 1,
+    "mip_gap": 1e-06,
+    "master_gap": 0,
+    "absolute_mip_gap": 0,
+    "benders_epsilon": 1e-09,
+    "validation": 1e-06,
+    "driver": 2,
+    "recovery_seconds": 10
+  },
+  "budget_seconds": 3600,
+  "notebook_sha256": "273fd5bd054ea63f402bf83bee77b6a0a0da68cc78c11c938eceb88f968c0b7b",
+  "sequential_keys": [
+    [
+      "graph__10-1000-0.10-02_4",
+      "Bounded Monolithic"
+    ],
+    [
+      "graph__10-1000-0.10-02_4",
+      "Bounded Benders"
+    ],
+    [
+      "graph__10-1000-0.10-02_4",
+      "Quinton Monolithic"
+    ],
+    [
+      "graph__10-1000-0.10-02_4",
+      "Quinton Benders"
+    ],
+    [
+      "graph__10-1000-0.10-02_4",
+      "Bounded Quinton Monolithic"
+    ],
+    [
+      "graph__10-1000-0.10-02_4",
+      "Bounded Quinton Benders"
+    ],
+    [
+      "graph__10-1000-0.10-03_18",
+      "Bounded Monolithic"
+    ],
+    [
+      "graph__10-1000-0.10-03_18",
+      "Bounded Benders"
+    ],
+    [
+      "graph__10-1000-0.10-03_18",
+      "Quinton Monolithic"
+    ],
+    [
+      "graph__10-1000-0.10-03_18",
+      "Quinton Benders"
+    ],
+    [
+      "graph__10-1000-0.10-03_18",
+      "Bounded Quinton Monolithic"
+    ],
+    [
+      "graph__10-1000-0.10-03_18",
+      "Bounded Quinton Benders"
+    ],
+    [
+      "graph__15-1000-0.10-02_16",
+      "Bounded Monolithic"
+    ],
+    [
+      "graph__15-1000-0.10-02_16",
+      "Bounded Benders"
+    ],
+    [
+      "graph__15-1000-0.10-02_16",
+      "Quinton Monolithic"
+    ],
+    [
+      "graph__15-1000-0.10-02_16",
+      "Quinton Benders"
+    ],
+    [
+      "graph__15-1000-0.10-02_16",
+      "Bounded Quinton Monolithic"
+    ],
+    [
+      "graph__15-1000-0.10-02_16",
+      "Bounded Quinton Benders"
+    ],
+    [
+      "graph__10-1000-0.10-02_0",
+      "Bounded Monolithic"
+    ],
+    [
+      "graph__10-1000-0.10-02_0",
+      "Bounded Benders"
+    ],
+    [
+      "graph__10-1000-0.10-02_0",
+      "Quinton Monolithic"
+    ],
+    [
+      "graph__10-1000-0.10-02_0",
+      "Quinton Benders"
+    ],
+    [
+      "graph__10-1000-0.10-02_0",
+      "Bounded Quinton Monolithic"
+    ],
+    [
+      "graph__10-1000-0.10-02_0",
+      "Bounded Quinton Benders"
+    ],
+    [
+      "graph__10-1000-0.10-03_5",
+      "Bounded Monolithic"
+    ],
+    [
+      "graph__10-1000-0.10-03_5",
+      "Bounded Benders"
+    ],
+    [
+      "graph__10-1000-0.10-03_5",
+      "Quinton Monolithic"
+    ],
+    [
+      "graph__10-1000-0.10-03_5",
+      "Quinton Benders"
+    ],
+    [
+      "graph__10-1000-0.10-03_5",
+      "Bounded Quinton Monolithic"
+    ],
+    [
+      "graph__10-1000-0.10-03_5",
+      "Bounded Quinton Benders"
+    ],
+    [
+      "graph__15-1000-0.10-02_17",
+      "Bounded Monolithic"
+    ],
+    [
+      "graph__15-1000-0.10-02_17",
+      "Bounded Benders"
+    ],
+    [
+      "graph__15-1000-0.10-02_17",
+      "Quinton Monolithic"
+    ],
+    [
+      "graph__15-1000-0.10-02_17",
+      "Quinton Benders"
+    ],
+    [
+      "graph__15-1000-0.10-02_17",
+      "Bounded Quinton Monolithic"
+    ]
+  ],
+  "sequential_sha256": "9788f0119d178e11ee13dfd23824f4c596ef83f60a282d1fa97a79744ce1d6b4",
+  "queues": [
+    [
+      [
+        "graph__10-1000-0.10-03_12",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_12",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_12",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_12",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_12",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_17",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_17",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_17",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_17",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_17",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_3",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_3",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_17",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_17",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_17",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_17",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_9",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_9",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_18",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_8",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_8",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_8",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_5",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_7",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_7",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_7",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_8",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_8",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_8",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_8",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_0",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_0",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_0",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_16",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_16",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_11",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_11",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_11",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_11",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_11",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_6",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_6",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_10",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_3",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_3",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_3",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_3",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_3",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_3",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_3",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_3",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_18",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_18",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_18",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_18",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_18",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_15",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_15",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_15",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_15",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_16",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_16",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_16",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_1",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_1",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_1",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_2",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_2",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_2",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_2",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_2",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_2",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_19",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_19",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_19",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_19",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_19",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_19",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_19",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_19",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_19",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_13",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_13",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_13",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_13",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_1",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_6",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_12",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_12",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_12",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_12",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_12",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_12",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_12",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_12",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_12",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_6",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_6",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_6",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_14",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_14",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_14",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_14",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_14",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_6",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_6",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_9",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_9",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_9",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_9",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_10",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_10",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_10",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_13",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_13",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_13",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_2",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_2",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_2",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_2",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_2",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_1",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_1",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_1",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_1",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_1",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_4",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_4",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_4",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_3",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_3",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_14",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_14",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_12",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_12",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_0",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_0",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_0",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_14",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_14",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_14",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_4",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_4",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_2",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_2",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_2",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_2",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_2",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_17",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_7",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_7",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_14",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_14",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_14",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_7",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_7",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_7",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_15",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_4",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_4",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_4",
+        "Bounded Quinton Benders"
+      ]
+    ],
+    [
+      [
+        "graph__15-1000-0.10-02_17",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_12",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_17",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_3",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_3",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_3",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_3",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_17",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_17",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_9",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_9",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_9",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_9",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_18",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_18",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_18",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_18",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_18",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_8",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_8",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_8",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_5",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_5",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_5",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_5",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_5",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_7",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_7",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_7",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_8",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_8",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_0",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_0",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_0",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_16",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_16",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_16",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_16",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_11",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_6",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_6",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_6",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_6",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_10",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_10",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_10",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_10",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_10",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_3",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_3",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_3",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_3",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_18",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_15",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_15",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_16",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_16",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_16",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_1",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_1",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_1",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_2",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_2",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_2",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_2",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_2",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_2",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_19",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_19",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_19",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_13",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_13",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_1",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_1",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_1",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_1",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_1",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_6",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_6",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_6",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_6",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_6",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_12",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_12",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_12",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_12",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_12",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_12",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_12",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_12",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_12",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_6",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_6",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_6",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_14",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_14",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_14",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_14",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_14",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_14",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_14",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_6",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_6",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_6",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_6",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_9",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_9",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_10",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_10",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_10",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_13",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_13",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_13",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_2",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_1",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_4",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_4",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_4",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_3",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_3",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_3",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_3",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_14",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_14",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_14",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-04_14",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_12",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_12",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_12",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_12",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_0",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_0",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_0",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_14",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_14",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_14",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_4",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_4",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_4",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_4",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-04_2",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_17",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_17",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_17",
+        "Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-02_17",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-02_17",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_7",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_7",
+        "Bounded Benders"
+      ],
+      [
+        "graph__10-1000-0.10-03_7",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__10-1000-0.10-03_7",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_14",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_14",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_14",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_7",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-03_7",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-03_7",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_15",
+        "Bounded Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_15",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_15",
+        "Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-04_15",
+        "Bounded Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-04_15",
+        "Bounded Quinton Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_4",
+        "Bounded Benders"
+      ],
+      [
+        "graph__15-1000-0.10-02_4",
+        "Quinton Monolithic"
+      ],
+      [
+        "graph__15-1000-0.10-02_4",
+        "Bounded Quinton Monolithic"
+      ]
+    ]
+  ],
+  "archived_seconds": [
+    144866.3554961523,
+    144866.36133940332
+  ],
+  "missing_historical_times": 0,
+  "partition": "Longest historical solve time first within priority tiers, notebook order within each queue.",
+  "timing_note": "Concurrent experiments share host CPU, memory and thermal resources.",
+  "sessions": [
+    {
+      "mode": "dual",
+      "started_utc": "2026-12-11T07:02:09.124143+00:00",
+      "completed_at_start": 35,
+      "slots": 2,
+      "drain_requested_utc": "2026-12-11T11:56:11.009686+00:00",
+      "draining_keys": [
+        [
+          "graph__15-1000-0.10-03_17",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_18",
+          "Bounded Benders"
+        ]
+      ],
+      "ended_utc": "2026-12-11T12:43:28.895531+00:00",
+      "completed_at_end": 66,
+      "completed_keys": [
+        [
+          "graph__10-1000-0.10-03_12",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-03_12",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_12",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-03_12",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_12",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-03_12",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_17",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_17",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_17",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_17",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_17",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_17",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_17",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_3",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_3",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_3",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_3",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_3",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_3",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_17",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_17",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_17",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_17",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_17",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_17",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_9",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_9",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_9",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_9",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_18",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_18",
+          "Bounded Monolithic"
+        ]
+      ]
+    },
+    {
+      "mode": "4",
+      "slots": 4,
+      "started_utc": "2026-12-11T12:43:28.922737+00:00",
+      "completed_at_start": 66,
+      "queues": [
+        [
+          [
+            "graph__15-1000-0.10-03_9",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_8",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_5",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_7",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_8",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_8",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_7",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_5",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_1",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-03_3",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_12",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_17",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_11",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_12",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_6",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_12",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_4",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_2",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_15",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_14",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_15",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_9",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_18",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_0",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_4",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_16",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_0",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_15",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_10",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-03_3",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-03_3",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_14",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_10",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_12",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_12",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_11",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_14",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-03_2",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-03_2",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_10",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-03_6",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-03_15",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_14",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_2",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_14",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-03_6",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-03_14",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_10",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_6",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_1",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_14",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_4",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_1",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_17",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-03_7",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_9",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-03_19",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_12",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_12",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_14",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_0",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_14",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_11",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_2",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_2",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-03_3",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_3",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_14",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_6",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_13",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_7",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_14",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_7",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_12",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_14",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_14",
+            "Bounded Quinton Monolithic"
+          ]
+        ],
+        [
+          [
+            "graph__10-1000-0.10-02_8",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-03_9",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_7",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_5",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_7",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_7",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_8",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_10",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_12",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-03_2",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_0",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_3",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_18",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_2",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_14",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_15",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_18",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_7",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_4",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-03_3",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_14",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_14",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_6",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_19",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_18",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_9",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_4",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_6",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_7",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_17",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_17",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-03_8",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_14",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_14",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_13",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_12",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_12",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_2",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_2",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_13",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_15",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-03_13",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-03_1",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_4",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_2",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_6",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_10",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_14",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_19",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_19",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_6",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-03_3",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-03_4",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_6",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_3",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-03_0",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_6",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-03_4",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_14",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_4",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_8",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_14",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_2",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_0",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_13",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_4",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_1",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_12",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_2",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_1",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_8",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_1",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_14",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_14",
+            "Quinton Monolithic"
+          ]
+        ],
+        [
+          [
+            "graph__15-1000-0.10-04_18",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_8",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_18",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_18",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_5",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_5",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_12",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-03_3",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_18",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_2",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_7",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_1",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_10",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_12",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_2",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_0",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_19",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_19",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_12",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_3",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_1",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_1",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_14",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_11",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_1",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_6",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_19",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_4",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_16",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_3",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_2",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_2",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_8",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_7",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_12",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_12",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_15",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_10",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_8",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_4",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_6",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_2",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_0",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-03_7",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_19",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_19",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_13",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_1",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_6",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_16",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_19",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_16",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_16",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-03_6",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_14",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_1",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_16",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_4",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_14",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_3",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_0",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_9",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_3",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_6",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_8",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_12",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_17",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_11",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_12",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_4",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_2",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-03_13",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_2",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_13",
+            "Bounded Quinton Monolithic"
+          ]
+        ],
+        [
+          [
+            "graph__15-1000-0.10-04_7",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_18",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_5",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_7",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_15",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_18",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-03_3",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_15",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_2",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_1",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_15",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_1",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_9",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_6",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_6",
+            "Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_16",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_16",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_10",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_4",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_15",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_6",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_10",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_6",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-03_1",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_6",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_12",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_16",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_15",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_2",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_6",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-04_0",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_3",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_2",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_4",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-02_14",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_7",
+            "Bounded Benders"
+          ],
+          [
+            "graph__10-1000-0.10-02_3",
+            "Bounded Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_10",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_1",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_7",
+            "Bounded Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_14",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_9",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_16",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_13",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_4",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_19",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-04_16",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-03_6",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_11",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_17",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_0",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_2",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_12",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-04_10",
+            "Quinton Benders"
+          ],
+          [
+            "graph__15-1000-0.10-03_19",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_12",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__15-1000-0.10-02_1",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_14",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_13",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_12",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_16",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_3",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_13",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_0",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_4",
+            "Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-03_7",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-02_14",
+            "Bounded Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_12",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_13",
+            "Bounded Quinton Monolithic"
+          ],
+          [
+            "graph__10-1000-0.10-04_6",
+            "Bounded Quinton Monolithic"
+          ]
+        ]
+      ],
+      "archived_seconds": [
+        65363.36272076331,
+        65363.2811787012,
+        65363.35295734275,
+        65363.27590087708
+      ],
+      "completed_keys": [
+        [
+          "graph__15-1000-0.10-03_9",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_18",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_7",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_8",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_18",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_9",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_7",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_5",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_7",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_7",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_8",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_5",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_8",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_8",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_10",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_7",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_18",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_18",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_5",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_5",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_5",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_12",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_15",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_7",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_8",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_8",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_7",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_5",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_12",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_2",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_18",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_3",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_1",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_3",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_0",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_15",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_3",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_18",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_3",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_2",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_12",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_2",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_18",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_1",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_15",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_17",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_7",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_2",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_1",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_11",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_9",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_1",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_14",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_15",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_12",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_6",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_10",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_18",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_6",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_6",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_12",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_7",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_12",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_16",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_2",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_0",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_4",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_4",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_16",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-03_3",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_19",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_19",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_2",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_10",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_14",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_12",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_14",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_15",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_4",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_3",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_6",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_15",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_19",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_6",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_14",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_1",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_18",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_9",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_10",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_15",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_4",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_1",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_14",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_11",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_6",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_9",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_6",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_7",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_1",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_6",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-03_1",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_19",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_4",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_18",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_17",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_17",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_6",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_8",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_16",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_14",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_12",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_16",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_14",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_13",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_12",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_15",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_0",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_3",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_12",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_2",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_2",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_2",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_13",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_2",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_4",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_6",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_16",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_2",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_0",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-03_8",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_7",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_12",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_12",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_15",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_10",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_15",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_15",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-03_13",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-03_1",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_0",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_3",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_2",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_4",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_14",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_7",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_3",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-03_8",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_4",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_6",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_2",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_0",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-03_7",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_19",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_19",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_13",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_1",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_6",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_16",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_19",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_10",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_4",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_2",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_6",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_10",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_14",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_19",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_19",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_6",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-03_3",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_4",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_6",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_3",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_0",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_6",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_4",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_14",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_4",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_8",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_10",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_1",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_7",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_16",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_16",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_6",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_3",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-03_3",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_14",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_10",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_12",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_12",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_11",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_14",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-03_2",
+          "Bounded Benders"
+        ],
+        [
+          "graph__10-1000-0.10-03_2",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_10",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_6",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_15",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_14",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_2",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-02_14",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_14",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_2",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_0",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_14",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_9",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_16",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_13",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_4",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_14",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_1",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_16",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_4",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_14",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_3",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_0",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_9",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_3",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_6",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_8",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_12",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_17",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_11",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_12",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_4",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_2",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-03_13",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_2",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_13",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_6",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-03_14",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_10",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_6",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_1",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_14",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_4",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_1",
+          "Bounded Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_17",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_7",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_9",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_16",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_6",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_11",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_13",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_4",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_1",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_12",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-04_2",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_1",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_8",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_1",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_19",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_0",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_2",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_12",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_19",
+          "Quinton Benders"
+        ],
+        [
+          "graph__15-1000-0.10-04_12",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_12",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_14",
+          "Bounded Benders"
+        ],
+        [
+          "graph__15-1000-0.10-03_0",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_14",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_11",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_2",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_2",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_3",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_3",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_14",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_6",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_13",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_7",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_14",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_7",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_12",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_14",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_14",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-03_19",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_12",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-02_1",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_14",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_13",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_12",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_16",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_3",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_13",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_0",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_4",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_7",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_14",
+          "Bounded Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_12",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_13",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-03_14",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-04_6",
+          "Bounded Quinton Monolithic"
+        ],
+        [
+          "graph__10-1000-0.10-02_17",
+          "Quinton Benders"
+        ],
+        [
+          "graph__10-1000-0.10-02_14",
+          "Quinton Monolithic"
+        ],
+        [
+          "graph__15-1000-0.10-04_10",
+          "Quinton Benders"
+        ]
+      ],
+      "shared_dispatch_utc": "2026-12-12T12:53:58.576837+00:00",
+      "shared_dispatch_start": 305,
+      "ended_utc": "2026-12-12T14:14:09.277046+00:00",
+      "completed_at_end": 360
+    }
+  ]
+}

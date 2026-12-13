@@ -1,0 +1,37 @@
+group,method,verified optimal,time limit,master integrality screen,schedule check failed,solver error,unverified bound,allocation extraction failed,deviating objective
+10 tasks / 2 resources,Bounded Benders,15,4,1,0,0,0,0,0
+10 tasks / 2 resources,Bounded Monolithic,20,0,0,0,0,0,0,0
+10 tasks / 2 resources,Bounded Quinton Benders,7,10,1,0,0,2,0,0
+10 tasks / 2 resources,Bounded Quinton Monolithic,20,0,0,0,0,0,0,0
+10 tasks / 2 resources,Quinton Benders,1,12,4,0,2,1,0,0
+10 tasks / 2 resources,Quinton Monolithic,12,8,0,0,0,0,0,0
+10 tasks / 3 resources,Bounded Benders,18,0,2,0,0,0,0,0
+10 tasks / 3 resources,Bounded Monolithic,19,1,0,0,0,0,0,0
+10 tasks / 3 resources,Bounded Quinton Benders,5,7,6,0,0,2,0,0
+10 tasks / 3 resources,Bounded Quinton Monolithic,18,1,0,1,0,0,0,0
+10 tasks / 3 resources,Quinton Benders,0,12,6,0,2,0,0,0
+10 tasks / 3 resources,Quinton Monolithic,17,2,0,1,0,0,0,0
+10 tasks / 4 resources,Bounded Benders,20,0,0,0,0,0,0,0
+10 tasks / 4 resources,Bounded Monolithic,20,0,0,0,0,0,0,0
+10 tasks / 4 resources,Bounded Quinton Benders,3,3,14,0,0,0,0,0
+10 tasks / 4 resources,Bounded Quinton Monolithic,20,0,0,0,0,0,0,0
+10 tasks / 4 resources,Quinton Benders,3,11,5,0,1,0,0,0
+10 tasks / 4 resources,Quinton Monolithic,18,1,0,0,0,0,1,0
+15 tasks / 2 resources,Bounded Benders,7,11,2,0,0,0,0,0
+15 tasks / 2 resources,Bounded Monolithic,16,4,0,0,0,0,0,0
+15 tasks / 2 resources,Bounded Quinton Benders,1,18,0,0,0,1,0,0
+15 tasks / 2 resources,Bounded Quinton Monolithic,14,4,0,2,0,0,0,0
+15 tasks / 2 resources,Quinton Benders,0,17,1,0,2,0,0,0
+15 tasks / 2 resources,Quinton Monolithic,10,8,0,2,0,0,0,0
+15 tasks / 3 resources,Bounded Benders,13,7,0,0,0,0,0,0
+15 tasks / 3 resources,Bounded Monolithic,17,2,0,1,0,0,0,0
+15 tasks / 3 resources,Bounded Quinton Benders,0,10,10,0,0,0,0,0
+15 tasks / 3 resources,Bounded Quinton Monolithic,15,4,0,0,0,0,0,1
+15 tasks / 3 resources,Quinton Benders,0,14,0,1,5,0,0,0
+15 tasks / 3 resources,Quinton Monolithic,14,6,0,0,0,0,0,0
+15 tasks / 4 resources,Bounded Benders,13,6,1,0,0,0,0,0
+15 tasks / 4 resources,Bounded Monolithic,17,2,0,1,0,0,0,0
+15 tasks / 4 resources,Bounded Quinton Benders,0,6,14,0,0,0,0,0
+15 tasks / 4 resources,Bounded Quinton Monolithic,17,2,0,0,0,1,0,0
+15 tasks / 4 resources,Quinton Benders,0,16,0,1,3,0,0,0
+15 tasks / 4 resources,Quinton Monolithic,14,6,0,0,0,0,0,0

@@ -1,0 +1,7 @@
+first,second,source,paired,incomplete,first only,second only,both,neither,max period difference,median time difference (s)
+Quinton Monolithic,Bounded Quinton Monolithic,fresh,120,0,3,22,82,13,1.7525962903164327e-09,-0.25049999998736894
+Quinton Monolithic,Bounded Quinton Monolithic,archive,120,0,8,22,77,13,0.01574582898774679,-0.1869999999180436
+Quinton Benders,Bounded Quinton Benders,fresh,120,0,2,14,2,102,0.0,-3.951041799997256
+Quinton Benders,Bounded Quinton Benders,archive,120,0,3,40,25,52,1.3642420526593924e-12,-13.12455129623413
+Bounded Monolithic,Bounded Benders,fresh,120,0,25,2,84,9,1.9099388737231493e-11,171.4531726999994
+Bounded Monolithic,Bounded Benders,archive,120,0,14,1,100,5,1.000444171950221e-11,100.91755967447534

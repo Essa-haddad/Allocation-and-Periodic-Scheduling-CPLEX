@@ -1,0 +1,7 @@
+method,completed,fresh optimal,"archive optimal, same IDs",review optimal,review %
+Bounded Monolithic,120,108,114,109,90.83333333333333
+Bounded Benders,120,86,101,86,71.66666666666667
+Quinton Monolithic,120,85,85,85,70.83333333333333
+Quinton Benders,120,4,28,4,3.3333333333333335
+Bounded Quinton Monolithic,120,103,99,104,86.66666666666667
+Bounded Quinton Benders,120,16,65,16,13.333333333333334

@@ -1,0 +1,7 @@
+method,verified optimal,time limit,master integrality screen,schedule check failed,solver error,unverified bound,allocation extraction failed,deviating objective
+Bounded Monolithic,109,9,0,2,0,0,0,0
+Bounded Benders,86,28,6,0,0,0,0,0
+Quinton Monolithic,85,31,0,3,0,0,1,0
+Quinton Benders,4,82,16,2,15,1,0,0
+Bounded Quinton Monolithic,104,11,0,3,0,1,0,1
+Bounded Quinton Benders,16,54,45,0,0,5,0,0

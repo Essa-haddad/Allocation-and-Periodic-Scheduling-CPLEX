@@ -1,0 +1,7 @@
+method,timeout,archive_timeout,archive_timeout_label,both_timeout,lost_optimum,median_solve_s,median_outside_calls_s
+Bounded Benders,28,19,19,18,10,3600.052699400001,1629.5691205001203
+Bounded Monolithic,9,6,6,6,3,3600.0160000000033,0.0
+Bounded Quinton Benders,54,41,40,26,25,3600.0110815000025,31.877144249974663
+Bounded Quinton Monolithic,11,9,6,8,2,3600.0160000000033,0.0
+Quinton Benders,82,47,46,44,12,3600.0109987500036,0.5208962500182679
+Quinton Monolithic,31,24,16,24,5,3600.015999999996,0.0

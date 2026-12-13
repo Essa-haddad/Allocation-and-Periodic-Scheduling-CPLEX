@@ -1,0 +1,741 @@
+dataset,instance,method,raw_status,status,period,solve_seconds,verification
+main,graph__10-1000-0.10-02_0,Bounded Monolithic,integer optimal solution,optimal,6494.0,0.1880000000819564,verification successful | matching objectives
+main,graph__10-1000-0.10-02_0,Bounded Benders,optimal solution,optimal,6493.999999999997,17.3924458026886,verification successful | matching objectives
+main,graph__10-1000-0.10-02_0,Quinton Monolithic,"integer optimal, tolerance",optimal,6494.0,0.17199999978765845,verification successful | matching objectives
+main,graph__10-1000-0.10-02_0,Quinton Benders,optimal solution,optimal,6494.000000000002,17.31557846069336,verification successful | matching objectives
+main,graph__10-1000-0.10-02_0,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,6494.0,0.17100000008940697,verification successful | matching objectives
+main,graph__10-1000-0.10-02_0,Bounded Quinton Benders,optimal solution,optimal,6494.000000000002,7.012789249420166,verification successful | matching objectives
+main,graph__10-1000-0.10-02_1,Bounded Monolithic,integer optimal solution,optimal,4316.999999999998,7.125,verification successful | matching objectives
+main,graph__10-1000-0.10-02_1,Bounded Benders,optimal solution,optimal,4317.0,596.4673399925232,verification successful | matching objectives
+main,graph__10-1000-0.10-02_1,Quinton Monolithic,time limit exceeded,time_limit,4316.999999999999,3608.1720000002533,verification successful | matching objectives
+main,graph__10-1000-0.10-02_1,Quinton Benders,time limit exceeded,time_limit,7312.999999999998,3600.4836897850037,verification successful | matching objectives
+main,graph__10-1000-0.10-02_1,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,4317.0,0.7809999999590218,verification successful | matching objectives
+main,graph__10-1000-0.10-02_1,Bounded Quinton Benders,optimal solution,optimal,4316.999999999993,1380.256784915924,verification successful | matching objectives
+main,graph__10-1000-0.10-02_10,Bounded Monolithic,integer optimal solution,optimal,4871.0,12.359999999869615,verification successful | matching objectives
+main,graph__10-1000-0.10-02_10,Bounded Benders,optimal solution,optimal,4871.000000000001,692.1729805469513,verification successful | matching objectives
+main,graph__10-1000-0.10-02_10,Quinton Monolithic,time limit exceeded,time_limit,4870.999999999994,3614.0,verification successful | matching objectives
+main,graph__10-1000-0.10-02_10,Quinton Benders,optimal solution,deviating_objective,5082.0,61.29236960411072,verification successful | matching objectives
+main,graph__10-1000-0.10-02_10,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,4870.999999999997,2.5779999997466803,verification successful | matching objectives
+main,graph__10-1000-0.10-02_10,Bounded Quinton Benders,optimal solution,optimal,4871.0,2478.3208367824554,verification successful | matching objectives
+main,graph__10-1000-0.10-02_11,Bounded Monolithic,integer optimal solution,optimal,6294.0,0.125,verification successful | matching objectives
+main,graph__10-1000-0.10-02_11,Bounded Benders,optimal solution,optimal,6294.000000000007,2.368112087249756,verification successful | matching objectives
+main,graph__10-1000-0.10-02_11,Quinton Monolithic,integer optimal solution,optimal,6294.000000000002,0.14099999982863665,verification successful | matching objectives
+main,graph__10-1000-0.10-02_11,Quinton Benders,optimal solution,optimal,6293.999999999999,7.49244499206543,verification successful | matching objectives
+main,graph__10-1000-0.10-02_11,Bounded Quinton Monolithic,integer optimal solution,optimal,6294.000000000004,0.125,verification successful | matching objectives
+main,graph__10-1000-0.10-02_11,Bounded Quinton Benders,optimal solution,optimal,6293.999999999999,0.21943163871765137,verification successful | matching objectives
+main,graph__10-1000-0.10-02_12,Bounded Monolithic,integer optimal solution,optimal,6463.0,0.10900000017136335,verification successful | matching objectives
+main,graph__10-1000-0.10-02_12,Bounded Benders,optimal solution,optimal,6462.999999999996,17.01688289642334,verification successful | matching objectives
+main,graph__10-1000-0.10-02_12,Quinton Monolithic,"integer optimal, tolerance",optimal,6462.999999999998,0.26500000013038516,verification successful | matching objectives
+main,graph__10-1000-0.10-02_12,Quinton Benders,optimal solution,optimal,6463.0,19.574917554855347,verification successful | matching objectives
+main,graph__10-1000-0.10-02_12,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,6462.999999999998,0.20299999974668026,verification successful | matching objectives
+main,graph__10-1000-0.10-02_12,Bounded Quinton Benders,optimal solution,optimal,6463.0,22.394582986831665,verification successful | matching objectives
+main,graph__10-1000-0.10-02_13,Bounded Monolithic,integer optimal solution,optimal,5268.0,0.9849999998696148,verification successful | matching objectives
+main,graph__10-1000-0.10-02_13,Bounded Benders,optimal solution,optimal,5267.999999999997,137.53161883354187,verification successful | matching objectives
+main,graph__10-1000-0.10-02_13,Quinton Monolithic,"integer optimal, tolerance",optimal,5268.000000000001,0.5469999997876585,verification successful | matching objectives
+main,graph__10-1000-0.10-02_13,Quinton Benders,optimal solution,optimal,5268.0,1126.2713224887848,verification successful | matching objectives
+main,graph__10-1000-0.10-02_13,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,5267.999999999998,0.1880000000819564,verification successful | matching objectives
+main,graph__10-1000-0.10-02_13,Bounded Quinton Benders,optimal solution,optimal,5268.0,241.84197998046875,verification successful | matching objectives
+main,graph__10-1000-0.10-02_14,Bounded Monolithic,integer optimal solution,optimal,5518.0,0.17199999978765845,verification successful | matching objectives
+main,graph__10-1000-0.10-02_14,Bounded Benders,optimal solution,optimal,5517.999999999997,22.635268926620483,verification successful | matching objectives
+main,graph__10-1000-0.10-02_14,Quinton Monolithic,integer optimal solution,optimal,5518.000000000004,0.13999999966472387,verification successful | matching objectives
+main,graph__10-1000-0.10-02_14,Quinton Benders,aux sub problem infeasible,solve_error,8378.0,0.43413400650024414,Verification failed
+main,graph__10-1000-0.10-02_14,Bounded Quinton Monolithic,integer optimal solution,optimal,5518.000000000079,0.17200000025331974,verification successful | matching objectives
+main,graph__10-1000-0.10-02_14,Bounded Quinton Benders,optimal solution,optimal,5518.000000000002,2.2761635780334473,verification successful | matching objectives
+main,graph__10-1000-0.10-02_15,Bounded Monolithic,integer optimal solution,optimal,4771.0,4.811999999918044,verification successful | matching objectives
+main,graph__10-1000-0.10-02_15,Bounded Benders,optimal solution,optimal,4771.0,388.9990973472595,verification successful | matching objectives
+main,graph__10-1000-0.10-02_15,Quinton Monolithic,time limit exceeded,time_limit,4770.999999999999,3610.563000000082,verification successful | matching objectives
+main,graph__10-1000-0.10-02_15,Quinton Benders,time limit exceeded,time_limit,7028.0,3600.994064807892,verification successful | matching objectives
+main,graph__10-1000-0.10-02_15,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,4770.999999999999,1.25,verification successful | matching objectives
+main,graph__10-1000-0.10-02_15,Bounded Quinton Benders,optimal solution,optimal,4771.0,1305.9788868427277,verification successful | matching objectives
+main,graph__10-1000-0.10-02_16,Bounded Monolithic,integer optimal solution,optimal,5217.0,1.0469999997876585,verification successful | matching objectives
+main,graph__10-1000-0.10-02_16,Bounded Benders,optimal solution,optimal,5217.0,132.35726356506348,verification successful | matching objectives
+main,graph__10-1000-0.10-02_16,Quinton Monolithic,"integer optimal, tolerance",optimal,5216.999999999999,0.6720000002533197,verification successful | matching objectives
+main,graph__10-1000-0.10-02_16,Quinton Benders,time limit exceeded,time_limit,5216.999999999999,3600.023360967636,verification successful | matching objectives
+main,graph__10-1000-0.10-02_16,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,5217.000000000001,0.29700000025331974,verification successful | matching objectives
+main,graph__10-1000-0.10-02_16,Bounded Quinton Benders,optimal solution,optimal,5216.999999999999,132.849782705307,verification successful | matching objectives
+main,graph__10-1000-0.10-02_17,Bounded Monolithic,integer optimal solution,optimal,4815.0,1.2659999998286366,verification successful | matching objectives
+main,graph__10-1000-0.10-02_17,Bounded Benders,optimal solution,optimal,4815.0,82.28871178627014,verification successful | matching objectives
+main,graph__10-1000-0.10-02_17,Quinton Monolithic,time limit exceeded,time_limit,4814.999999999998,3602.9839999997057,verification successful | matching objectives
+main,graph__10-1000-0.10-02_17,Quinton Benders,aux sub problem optimal with unscaled infeasibilities,solve_error,6552.0,1.2178568840026855,Verification failed
+main,graph__10-1000-0.10-02_17,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,4815.000000000001,0.23499999986961484,verification successful | matching objectives
+main,graph__10-1000-0.10-02_17,Bounded Quinton Benders,optimal solution,optimal,4815.000000000001,169.67369771003723,verification successful | matching objectives
+main,graph__10-1000-0.10-02_18,Bounded Monolithic,integer optimal solution,optimal,4574.0,0.6559999999590218,verification successful | matching objectives
+main,graph__10-1000-0.10-02_18,Bounded Benders,optimal solution,optimal,4574.0,135.16489386558533,verification successful | matching objectives
+main,graph__10-1000-0.10-02_18,Quinton Monolithic,integer optimal solution,constraint_violation,4571.664708350816,2.5630000000819564,No-overlap constraint violation between a0 (6172-7285) and a5 (7282-8248) | matching objectives
+main,graph__10-1000-0.10-02_18,Quinton Benders,optimal solution,deviating_objective,5121.999999999999,3599.949602365494,verification successful | matching objectives
+main,graph__10-1000-0.10-02_18,Bounded Quinton Monolithic,integer optimal solution,optimal,4574.0,0.23400000017136335,verification successful | matching objectives
+main,graph__10-1000-0.10-02_18,Bounded Quinton Benders,optimal solution,optimal,4574.0,150.4999611377716,verification successful | matching objectives
+main,graph__10-1000-0.10-02_19,Bounded Monolithic,integer optimal solution,optimal,5060.0,0.14000000013038516,verification successful | matching objectives
+main,graph__10-1000-0.10-02_19,Bounded Benders,optimal solution,optimal,5060.0,0.49172353744506836,verification successful | matching objectives
+main,graph__10-1000-0.10-02_19,Quinton Monolithic,integer optimal solution,optimal,5060.0,0.1559999999590218,verification successful | matching objectives
+main,graph__10-1000-0.10-02_19,Quinton Benders,optimal solution,optimal,5060.0,8.73923397064209,verification successful | matching objectives
+main,graph__10-1000-0.10-02_19,Bounded Quinton Monolithic,integer optimal solution,optimal,5060.0,0.21799999987706542,verification successful | matching objectives
+main,graph__10-1000-0.10-02_19,Bounded Quinton Benders,optimal solution,optimal,5060.0,5.852078199386597,verification successful | matching objectives
+main,graph__10-1000-0.10-02_2,Bounded Monolithic,integer optimal solution,optimal,5233.0,0.20299999974668026,verification successful | matching objectives
+main,graph__10-1000-0.10-02_2,Bounded Benders,optimal solution,optimal,5232.999999999999,27.38513946533203,verification successful | matching objectives
+main,graph__10-1000-0.10-02_2,Quinton Monolithic,integer optimal solution,optimal,5233.000000000003,0.20299999974668026,verification successful | matching objectives
+main,graph__10-1000-0.10-02_2,Quinton Benders,time limit exceeded,time_limit,5784.0,3602.5990974903107,verification successful | matching objectives
+main,graph__10-1000-0.10-02_2,Bounded Quinton Monolithic,integer optimal solution,optimal,5232.999999999999,0.2190000000409782,verification successful | matching objectives
+main,graph__10-1000-0.10-02_2,Bounded Quinton Benders,optimal solution,optimal,5232.999999999999,18.635975122451782,verification successful | matching objectives
+main,graph__10-1000-0.10-02_3,Bounded Monolithic,integer optimal solution,optimal,5728.99999999999,0.26500000013038516,verification successful | matching objectives
+main,graph__10-1000-0.10-02_3,Bounded Benders,optimal solution,optimal,5729.0,8.50790786743164,verification successful | matching objectives
+main,graph__10-1000-0.10-02_3,Quinton Monolithic,"integer optimal, tolerance",optimal,5729.000000000001,0.2809999999590218,verification successful | matching objectives
+main,graph__10-1000-0.10-02_3,Quinton Benders,optimal solution,optimal,5729.0,79.69939374923706,verification successful | matching objectives
+main,graph__10-1000-0.10-02_3,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,5729.000000000001,0.32800000021234155,verification successful | matching objectives
+main,graph__10-1000-0.10-02_3,Bounded Quinton Benders,optimal solution,optimal,5729.0,25.589202880859375,verification successful | matching objectives
+main,graph__10-1000-0.10-02_4,Bounded Monolithic,integer optimal solution,optimal,7140.999999999991,0.125,verification successful | matching objectives
+main,graph__10-1000-0.10-02_4,Bounded Benders,optimal solution,optimal,7140.999999999996,0.6290178298950195,verification successful | matching objectives
+main,graph__10-1000-0.10-02_4,Quinton Monolithic,integer optimal solution,optimal,7140.999999999999,0.125,verification successful | matching objectives
+main,graph__10-1000-0.10-02_4,Quinton Benders,optimal solution,deviating_objective,7163.0,0.5781698226928711,verification successful | matching objectives
+main,graph__10-1000-0.10-02_4,Bounded Quinton Monolithic,integer optimal solution,optimal,7140.999999999999,0.06199999991804361,verification successful | matching objectives
+main,graph__10-1000-0.10-02_4,Bounded Quinton Benders,optimal solution,optimal,7141.000000000001,0.3069319725036621,verification successful | matching objectives
+main,graph__10-1000-0.10-02_5,Bounded Monolithic,integer optimal solution,optimal,8097.0,0.125,verification successful | matching objectives
+main,graph__10-1000-0.10-02_5,Bounded Benders,optimal solution,optimal,8097.0,3.69759202003479,verification successful | matching objectives
+main,graph__10-1000-0.10-02_5,Quinton Monolithic,"integer optimal, tolerance",optimal,8096.999999999998,0.20299999974668026,verification successful | matching objectives
+main,graph__10-1000-0.10-02_5,Quinton Benders,optimal solution,optimal,8096.999999999996,0.3260478973388672,verification successful | matching objectives
+main,graph__10-1000-0.10-02_5,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,8097.0,0.8280000002123415,verification successful | matching objectives
+main,graph__10-1000-0.10-02_5,Bounded Quinton Benders,optimal solution,optimal,8096.999999999996,0.9127016067504883,verification successful | matching objectives
+main,graph__10-1000-0.10-02_6,Bounded Monolithic,integer optimal solution,optimal,4485.999999999998,6.859999999869615,verification successful | matching objectives
+main,graph__10-1000-0.10-02_6,Bounded Benders,optimal solution,optimal,4486.0,96.53325390815735,verification successful | matching objectives
+main,graph__10-1000-0.10-02_6,Quinton Monolithic,time limit exceeded,constraint_violation,4485.982728974002,3645.0,No-overlap constraint violation between a7 (2627-3432) and a5 (5651284-5652338) | matching objectives
+main,graph__10-1000-0.10-02_6,Quinton Benders,time limit exceeded,time_limit,5036.0,3601.6018505096436,verification successful | matching objectives
+main,graph__10-1000-0.10-02_6,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,4485.999999999987,2.530999999959022,verification successful | matching objectives
+main,graph__10-1000-0.10-02_6,Bounded Quinton Benders,optimal solution,optimal,4485.999999999996,298.3135817050934,verification successful | matching objectives
+main,graph__10-1000-0.10-02_7,Bounded Monolithic,integer optimal solution,optimal,4348.0,0.1880000000819564,verification successful | matching objectives
+main,graph__10-1000-0.10-02_7,Bounded Benders,optimal solution,optimal,4348.0,32.149611473083496,verification successful | matching objectives
+main,graph__10-1000-0.10-02_7,Quinton Monolithic,"integer optimal, tolerance",optimal,4348.000000000001,0.2649999996647239,verification successful | matching objectives
+main,graph__10-1000-0.10-02_7,Quinton Benders,optimal solution,optimal,4348.0,11.514564752578735,verification successful | matching objectives
+main,graph__10-1000-0.10-02_7,Bounded Quinton Monolithic,integer optimal solution,optimal,4348.000000000001,0.17199999978765845,verification successful | matching objectives
+main,graph__10-1000-0.10-02_7,Bounded Quinton Benders,optimal solution,optimal,4348.0,29.891592025756836,verification successful | matching objectives
+main,graph__10-1000-0.10-02_8,Bounded Monolithic,integer optimal solution,optimal,4270.0,47.04600000008941,verification successful | matching objectives
+main,graph__10-1000-0.10-02_8,Bounded Benders,optimal solution,optimal,4270.0,2894.1100783348083,verification successful | matching objectives
+main,graph__10-1000-0.10-02_8,Quinton Monolithic,time limit exceeded,constraint_violation,4269.473399330915,3611.155999999959,No-overlap constraint violation between a3 (10929-11897) and a2 (3358-4269) | matching objectives
+main,graph__10-1000-0.10-02_8,Quinton Benders,dual sub problem optimal with unscaled infeasibilities,solve_error,8019.000000000001,0.28052783012390137,Verification failed
+main,graph__10-1000-0.10-02_8,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,4269.999999999997,2.3590000001713634,verification successful | matching objectives
+main,graph__10-1000-0.10-02_8,Bounded Quinton Benders,time limit exceeded,time_limit,4269.999999999999,3600.0304379463196,verification successful | matching objectives
+main,graph__10-1000-0.10-02_9,Bounded Monolithic,integer optimal solution,optimal,4287.0,9.25,verification successful | matching objectives
+main,graph__10-1000-0.10-02_9,Bounded Benders,optimal solution,optimal,4287.0,2814.02609705925,verification successful | matching objectives
+main,graph__10-1000-0.10-02_9,Quinton Monolithic,"integer optimal, tolerance",optimal,4287.0,14.264999999664724,verification successful | matching objectives
+main,graph__10-1000-0.10-02_9,Quinton Benders,time limit exceeded,time_limit,4879.0,3600.0462634563446,verification successful | matching objectives
+main,graph__10-1000-0.10-02_9,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,4287.000000000005,2.094000000040978,verification successful | matching objectives
+main,graph__10-1000-0.10-02_9,Bounded Quinton Benders,time limit exceeded,time_limit,4286.999999999998,3600.750858783722,verification successful | matching objectives
+main,graph__10-1000-0.10-03_0,Bounded Monolithic,integer optimal solution,optimal,4465.0,0.26500000013038516,verification successful | matching objectives
+main,graph__10-1000-0.10-03_0,Bounded Benders,optimal solution,optimal,4465.000000000003,28.605894804000854,verification successful | matching objectives
+main,graph__10-1000-0.10-03_0,Quinton Monolithic,integer optimal solution,optimal,4465.000000000001,0.2809999999590218,verification successful | matching objectives
+main,graph__10-1000-0.10-03_0,Quinton Benders,optimal solution,optimal,4465.0,782.5198814868927,verification successful | matching objectives
+main,graph__10-1000-0.10-03_0,Bounded Quinton Monolithic,integer optimal solution,optimal,4465.0,0.25,verification successful | matching objectives
+main,graph__10-1000-0.10-03_0,Bounded Quinton Benders,optimal solution,optimal,4465.0,64.25805950164795,verification successful | matching objectives
+main,graph__10-1000-0.10-03_1,Bounded Monolithic,integer optimal solution,optimal,3923.0,0.17199999978765845,verification successful | matching objectives
+main,graph__10-1000-0.10-03_1,Bounded Benders,optimal solution,optimal,3923.000000000004,5.659256458282471,verification successful | matching objectives
+main,graph__10-1000-0.10-03_1,Quinton Monolithic,integer optimal solution,optimal,3923.0000000000005,0.25,verification successful | matching objectives
+main,graph__10-1000-0.10-03_1,Quinton Benders,optimal solution,deviating_objective,4046.0000000000005,258.77964782714844,verification successful | matching objectives
+main,graph__10-1000-0.10-03_1,Bounded Quinton Monolithic,integer optimal solution,optimal,3923.0000000000005,0.1869999999180436,verification successful | matching objectives
+main,graph__10-1000-0.10-03_1,Bounded Quinton Benders,optimal solution,optimal,3922.999999999999,1.4039390087127686,verification successful | matching objectives
+main,graph__10-1000-0.10-03_10,Bounded Monolithic,integer optimal solution,optimal,3073.0,4.25,verification successful | matching objectives
+main,graph__10-1000-0.10-03_10,Bounded Benders,optimal solution,optimal,3073.0,913.2143168449402,verification successful | matching objectives
+main,graph__10-1000-0.10-03_10,Quinton Monolithic,time limit exceeded,constraint_violation,3085.4584974382497,3603.719000000041,Channel constraint violation between a0 (6601-7403) and a4 (4317-5135) | matching objectives
+main,graph__10-1000-0.10-03_10,Quinton Benders,dual sub problem optimal with unscaled infeasibilities,solve_error,4339.0,0.9537513256072998,Verification failed
+main,graph__10-1000-0.10-03_10,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,3072.9969935751856,3.671000000089407,verification successful | matching objectives
+main,graph__10-1000-0.10-03_10,Bounded Quinton Benders,optimal solution,optimal,3072.9999999999995,1242.8217651844025,verification successful | matching objectives
+main,graph__10-1000-0.10-03_11,Bounded Monolithic,integer optimal solution,optimal,2719.0,2.344000000040978,verification successful | matching objectives
+main,graph__10-1000-0.10-03_11,Bounded Benders,optimal solution,optimal,2718.9999999999986,597.7990715503693,verification successful | matching objectives
+main,graph__10-1000-0.10-03_11,Quinton Monolithic,"integer optimal, tolerance",constraint_violation,2717.957816377171,3.625,No-overlap constraint violation between a9 (1556-1976) and a2 (1975-3233) | matching objectives
+main,graph__10-1000-0.10-03_11,Quinton Benders,time limit exceeded,time_limit,3221.0,3600.941927433014,verification successful | matching objectives
+main,graph__10-1000-0.10-03_11,Bounded Quinton Monolithic,"integer optimal, tolerance",constraint_violation,2717.957816377171,0.4690000000409782,No-overlap constraint violation between a9 (1556-1976) and a2 (1975-3233) | matching objectives
+main,graph__10-1000-0.10-03_11,Bounded Quinton Benders,optimal solution,optimal,2719.0,1713.906935453415,verification successful | matching objectives
+main,graph__10-1000-0.10-03_12,Bounded Monolithic,integer optimal solution,optimal,4626.0,0.1880000000819564,verification successful | matching objectives
+main,graph__10-1000-0.10-03_12,Bounded Benders,optimal solution,optimal,4626.000000000003,21.257383584976196,verification successful | matching objectives
+main,graph__10-1000-0.10-03_12,Quinton Monolithic,"integer optimal, tolerance",deviating_objective,4646.0,0.25,verification successful | matching objectives
+main,graph__10-1000-0.10-03_12,Quinton Benders,time limit exceeded,time_limit,5112.0,3600.030856847763,verification successful | matching objectives
+main,graph__10-1000-0.10-03_12,Bounded Quinton Monolithic,integer optimal solution,optimal,4626.000000000001,0.23400000017136335,verification successful | matching objectives
+main,graph__10-1000-0.10-03_12,Bounded Quinton Benders,optimal solution,deviating_objective,4646.000000000001,123.56428050994873,verification successful | matching objectives
+main,graph__10-1000-0.10-03_13,Bounded Monolithic,integer optimal solution,optimal,4905.999999999999,0.26500000013038516,verification successful | matching objectives
+main,graph__10-1000-0.10-03_13,Bounded Benders,optimal solution,optimal,4906.000000000004,7.685348749160767,verification successful | matching objectives
+main,graph__10-1000-0.10-03_13,Quinton Monolithic,"integer optimal, tolerance",deviating_objective,4921.999999999999,0.14000000013038516,verification successful | matching objectives
+main,graph__10-1000-0.10-03_13,Quinton Benders,optimal solution,deviating_objective,4921.999999999999,2.070910692214966,verification successful | matching objectives
+main,graph__10-1000-0.10-03_13,Bounded Quinton Monolithic,integer optimal solution,optimal,4906.0,0.07800000021234155,verification successful | matching objectives
+main,graph__10-1000-0.10-03_13,Bounded Quinton Benders,optimal solution,optimal,4905.999999999999,2.249401807785034,verification successful | matching objectives
+main,graph__10-1000-0.10-03_14,Bounded Monolithic,integer optimal solution,optimal,4307.0,0.10900000017136335,verification successful | matching objectives
+main,graph__10-1000-0.10-03_14,Bounded Benders,optimal solution,optimal,4307.000000000003,0.6294844150543213,verification successful | matching objectives
+main,graph__10-1000-0.10-03_14,Quinton Monolithic,integer optimal solution,optimal,4306.999999999999,0.0940000000409782,verification successful | matching objectives
+main,graph__10-1000-0.10-03_14,Quinton Benders,optimal solution,optimal,4307.0,3.5237228870391846,verification successful | matching objectives
+main,graph__10-1000-0.10-03_14,Bounded Quinton Monolithic,integer optimal solution,optimal,4306.999999999999,0.0940000000409782,verification successful | matching objectives
+main,graph__10-1000-0.10-03_14,Bounded Quinton Benders,optimal solution,optimal,4307.0,0.8590033054351807,verification successful | matching objectives
+main,graph__10-1000-0.10-03_15,Bounded Monolithic,integer optimal solution,optimal,3282.0,0.3440000000409782,verification successful | matching objectives
+main,graph__10-1000-0.10-03_15,Bounded Benders,optimal solution,optimal,3282.0000000000023,137.15600872039795,verification successful | matching objectives
+main,graph__10-1000-0.10-03_15,Quinton Monolithic,integer optimal solution,optimal,3282.0,0.39099999982863665,verification successful | matching objectives
+main,graph__10-1000-0.10-03_15,Quinton Benders,time limit exceeded,time_limit,4088.0,3600.0671648979187,verification successful | matching objectives
+main,graph__10-1000-0.10-03_15,Bounded Quinton Monolithic,integer optimal solution,optimal,3282.0,0.32799999974668026,verification successful | matching objectives
+main,graph__10-1000-0.10-03_15,Bounded Quinton Benders,optimal solution,optimal,3282.0,241.88569450378418,verification successful | matching objectives
+main,graph__10-1000-0.10-03_16,Bounded Monolithic,integer optimal solution,optimal,3434.0,0.17200000025331974,verification successful | matching objectives
+main,graph__10-1000-0.10-03_16,Bounded Benders,optimal solution,optimal,3434.0000000000023,8.234310865402222,verification successful | matching objectives
+main,graph__10-1000-0.10-03_16,Quinton Monolithic,integer optimal solution,optimal,3434.0,0.23500000033527613,verification successful | matching objectives
+main,graph__10-1000-0.10-03_16,Quinton Benders,optimal solution,optimal,3433.999999999999,2113.6496076583862,verification successful | matching objectives
+main,graph__10-1000-0.10-03_16,Bounded Quinton Monolithic,integer optimal solution,optimal,3434.0,0.11000000033527613,verification successful | matching objectives
+main,graph__10-1000-0.10-03_16,Bounded Quinton Benders,optimal solution,optimal,3433.999999999999,75.06294536590576,verification successful | matching objectives
+main,graph__10-1000-0.10-03_17,Bounded Monolithic,integer optimal solution,optimal,3040.0,1.5320000001229346,verification successful | matching objectives
+main,graph__10-1000-0.10-03_17,Bounded Benders,optimal solution,optimal,3040.0,82.47321105003357,verification successful | matching objectives
+main,graph__10-1000-0.10-03_17,Quinton Monolithic,"integer optimal, tolerance",optimal,3040.000000000001,0.29699999978765845,verification successful | matching objectives
+main,graph__10-1000-0.10-03_17,Quinton Benders,time limit exceeded,time_limit,3840.9999999999995,3600.0293974876404,verification successful | matching objectives
+main,graph__10-1000-0.10-03_17,Bounded Quinton Monolithic,integer optimal solution,optimal,3040.0,0.2809999999590218,verification successful | matching objectives
+main,graph__10-1000-0.10-03_17,Bounded Quinton Benders,optimal solution,optimal,3040.0000000000005,2778.8904950618744,verification successful | matching objectives
+main,graph__10-1000-0.10-03_18,Bounded Monolithic,integer optimal solution,optimal,4654.0,0.25,verification successful | matching objectives
+main,graph__10-1000-0.10-03_18,Bounded Benders,optimal solution,optimal,4654.000000000004,9.544558048248291,verification successful | matching objectives
+main,graph__10-1000-0.10-03_18,Quinton Monolithic,integer optimal solution,optimal,4654.0,0.8280000002123415,verification successful | matching objectives
+main,graph__10-1000-0.10-03_18,Quinton Benders,aux sub problem optimal with unscaled infeasibilities,solve_error,6301.0,0.37709712982177734,verification successful | matching objectives
+main,graph__10-1000-0.10-03_18,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,4654.0,0.2190000000409782,verification successful | matching objectives
+main,graph__10-1000-0.10-03_18,Bounded Quinton Benders,optimal solution,optimal,4654.0,23.728490352630615,verification successful | matching objectives
+main,graph__10-1000-0.10-03_19,Bounded Monolithic,time limit exceeded,time_limit,2908.9999999999986,3601.9529999997467,verification successful | matching objectives
+main,graph__10-1000-0.10-03_19,Bounded Benders,optimal solution,optimal,2909.0,280.0121958255768,verification successful | matching objectives
+main,graph__10-1000-0.10-03_19,Quinton Monolithic,time limit exceeded,time_limit,2966.999999999996,3618.875,verification successful | matching objectives
+main,graph__10-1000-0.10-03_19,Quinton Benders,time limit exceeded,constraint_violation,4065.000160897593,3606.672689437866,No-overlap constraint violation between a1 (4065000881174-4065000881933) and a0 (0-1056) | matching objectives
+main,graph__10-1000-0.10-03_19,Bounded Quinton Monolithic,time limit exceeded,time_limit,2908.9917347680807,3600.063000000082,verification successful | matching objectives
+main,graph__10-1000-0.10-03_19,Bounded Quinton Benders,time limit exceeded,time_limit,2908.9999999999995,3600.035249233246,verification successful | matching objectives
+main,graph__10-1000-0.10-03_2,Bounded Monolithic,integer optimal solution,optimal,3869.0,0.8590000001713634,verification successful | matching objectives
+main,graph__10-1000-0.10-03_2,Bounded Benders,optimal solution,optimal,3869.000000000003,22.139075994491577,verification successful | matching objectives
+main,graph__10-1000-0.10-03_2,Quinton Monolithic,integer optimal solution,optimal,3869.0000000000095,0.4059999999590218,verification successful | matching objectives
+main,graph__10-1000-0.10-03_2,Quinton Benders,optimal solution,constraint_violation,5477.0,0.1452176570892334,No-overlap constraint violation between a3 (5477003251475-5477003252341) and a8 (2458-3729) | matching objectives
+main,graph__10-1000-0.10-03_2,Bounded Quinton Monolithic,integer optimal solution,optimal,3868.999999999987,0.32899999991059303,verification successful | matching objectives
+main,graph__10-1000-0.10-03_2,Bounded Quinton Benders,optimal solution,deviating_objective,3883.0000000000005,15.809961557388306,verification successful | matching objectives
+main,graph__10-1000-0.10-03_3,Bounded Monolithic,integer optimal solution,optimal,3076.000000000002,1.3590000001713634,verification successful | matching objectives
+main,graph__10-1000-0.10-03_3,Bounded Benders,optimal solution,optimal,3076.000000000002,134.79561591148376,verification successful | matching objectives
+main,graph__10-1000-0.10-03_3,Quinton Monolithic,"integer optimal, tolerance",optimal,3076.000000000001,1.0469999997876585,verification successful | matching objectives
+main,graph__10-1000-0.10-03_3,Quinton Benders,time limit exceeded,time_limit,3594.0,3600.031040430069,verification successful | matching objectives
+main,graph__10-1000-0.10-03_3,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,3075.9999999999973,0.5150000001303852,verification successful | matching objectives
+main,graph__10-1000-0.10-03_3,Bounded Quinton Benders,optimal solution,optimal,3076.0000000000005,244.7484745979309,verification successful | matching objectives
+main,graph__10-1000-0.10-03_4,Bounded Monolithic,integer optimal solution,optimal,3212.0,1.375,verification successful | matching objectives
+main,graph__10-1000-0.10-03_4,Bounded Benders,optimal solution,optimal,3212.0,95.98991703987122,verification successful | matching objectives
+main,graph__10-1000-0.10-03_4,Quinton Monolithic,"integer optimal, tolerance",optimal,3211.9999999999973,0.5940000000409782,verification successful | matching objectives
+main,graph__10-1000-0.10-03_4,Quinton Benders,time limit exceeded,time_limit,3550.0000000000005,3600.0460002422333,verification successful | matching objectives
+main,graph__10-1000-0.10-03_4,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,3212.0000000000005,0.23399999970570207,verification successful | matching objectives
+main,graph__10-1000-0.10-03_4,Bounded Quinton Benders,optimal solution,optimal,3212.0,153.3262209892273,verification successful | matching objectives
+main,graph__10-1000-0.10-03_5,Bounded Monolithic,integer optimal solution,optimal,5153.0,0.23399999970570207,verification successful | matching objectives
+main,graph__10-1000-0.10-03_5,Bounded Benders,optimal solution,optimal,5153.000000000004,17.971026182174683,verification successful | matching objectives
+main,graph__10-1000-0.10-03_5,Quinton Monolithic,integer optimal solution,optimal,5153.0,0.1559999999590218,verification successful | matching objectives
+main,graph__10-1000-0.10-03_5,Quinton Benders,optimal solution,optimal,5153.0,5.658199787139893,verification successful | matching objectives
+main,graph__10-1000-0.10-03_5,Bounded Quinton Monolithic,integer optimal solution,optimal,5152.999999999999,0.2190000000409782,verification successful | matching objectives
+main,graph__10-1000-0.10-03_5,Bounded Quinton Benders,optimal solution,deviating_objective,5169.999999999999,25.069734811782837,verification successful | matching objectives
+main,graph__10-1000-0.10-03_6,Bounded Monolithic,integer optimal solution,optimal,3069.0,1.6719999997876585,verification successful | matching objectives
+main,graph__10-1000-0.10-03_6,Bounded Benders,optimal solution,optimal,3069.0000000000023,105.73818469047546,verification successful | matching objectives
+main,graph__10-1000-0.10-03_6,Quinton Monolithic,integer optimal solution,constraint_violation,3069.000000000001,0.3119999999180436,No-overlap constraint violation between a5 (1828-2896) and a1 (2892-3606) | matching objectives
+main,graph__10-1000-0.10-03_6,Quinton Benders,time limit exceeded,time_limit,3553.0,3600.0261850357056,verification successful | matching objectives
+main,graph__10-1000-0.10-03_6,Bounded Quinton Monolithic,integer optimal solution,optimal,3069.0,0.3119999999180436,verification successful | matching objectives
+main,graph__10-1000-0.10-03_6,Bounded Quinton Benders,optimal solution,optimal,3069.0,37.73093104362488,verification successful | matching objectives
+main,graph__10-1000-0.10-03_7,Bounded Monolithic,integer optimal solution,optimal,5893.0,0.17100000008940697,verification successful | matching objectives
+main,graph__10-1000-0.10-03_7,Bounded Benders,optimal solution,optimal,5893.000000000005,10.282694101333618,verification successful | matching objectives
+main,graph__10-1000-0.10-03_7,Quinton Monolithic,integer optimal solution,optimal,5892.999999999998,0.20300000021234155,verification successful | matching objectives
+main,graph__10-1000-0.10-03_7,Quinton Benders,optimal solution,optimal,5893.000000000001,3.7939541339874268,verification successful | matching objectives
+main,graph__10-1000-0.10-03_7,Bounded Quinton Monolithic,integer optimal solution,optimal,5893.000000000001,0.20299999974668026,verification successful | matching objectives
+main,graph__10-1000-0.10-03_7,Bounded Quinton Benders,optimal solution,optimal,5893.000000000001,4.79623818397522,verification successful | matching objectives
+main,graph__10-1000-0.10-03_8,Bounded Monolithic,integer optimal solution,optimal,4335.0,0.4380000000819564,verification successful | matching objectives
+main,graph__10-1000-0.10-03_8,Bounded Benders,optimal solution,optimal,4334.999999999997,77.75250601768494,verification successful | matching objectives
+main,graph__10-1000-0.10-03_8,Quinton Monolithic,integer optimal solution,optimal,4334.999999999999,0.26599999982863665,verification successful | matching objectives
+main,graph__10-1000-0.10-03_8,Quinton Benders,optimal solution,deviating_objective,4340.0,10.330222845077515,verification successful | matching objectives
+main,graph__10-1000-0.10-03_8,Bounded Quinton Monolithic,"integer optimal, tolerance",deviating_objective,4339.999999999998,0.17200000025331974,verification successful | matching objectives
+main,graph__10-1000-0.10-03_8,Bounded Quinton Benders,optimal solution,deviating_objective,4340.0,32.83057522773743,verification successful | matching objectives
+main,graph__10-1000-0.10-03_9,Bounded Monolithic,integer optimal solution,optimal,3488.0,0.45299999974668026,verification successful | matching objectives
+main,graph__10-1000-0.10-03_9,Bounded Benders,optimal solution,optimal,3488.0000000000023,40.80119442939758,verification successful | matching objectives
+main,graph__10-1000-0.10-03_9,Quinton Monolithic,integer optimal solution,optimal,3487.969667594983,0.4690000000409782,verification successful | matching objectives
+main,graph__10-1000-0.10-03_9,Quinton Benders,optimal solution,optimal,3488.0000000000005,516.1183602809906,verification successful | matching objectives
+main,graph__10-1000-0.10-03_9,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,3487.9836060209377,0.2809999999590218,verification successful | matching objectives
+main,graph__10-1000-0.10-03_9,Bounded Quinton Benders,optimal solution,optimal,3488.0000000000005,92.69943308830261,verification successful | matching objectives
+main,graph__10-1000-0.10-04_0,Bounded Monolithic,integer optimal solution,optimal,5042.0,0.23399999970570207,verification successful | matching objectives
+main,graph__10-1000-0.10-04_0,Bounded Benders,optimal solution,optimal,5042.000000000003,5.044691562652588,verification successful | matching objectives
+main,graph__10-1000-0.10-04_0,Quinton Monolithic,"integer optimal, tolerance",optimal,5042.0,0.4059999999590218,verification successful | matching objectives
+main,graph__10-1000-0.10-04_0,Quinton Benders,optimal solution,optimal,5042.000000000001,1432.1788618564606,verification successful | matching objectives
+main,graph__10-1000-0.10-04_0,Bounded Quinton Monolithic,integer optimal solution,optimal,5042.000000000001,0.32800000021234155,verification successful | matching objectives
+main,graph__10-1000-0.10-04_0,Bounded Quinton Benders,optimal solution,optimal,5042.000000000001,31.219346046447754,verification successful | matching objectives
+main,graph__10-1000-0.10-04_1,Bounded Monolithic,integer optimal solution,optimal,2289.0,2.3280000002123415,verification successful | matching objectives
+main,graph__10-1000-0.10-04_1,Bounded Benders,optimal solution,optimal,2289.0000000000005,464.89706921577454,verification successful | matching objectives
+main,graph__10-1000-0.10-04_1,Quinton Monolithic,time limit exceeded,time_limit,2346.992074543393,3602.842999999877,verification successful | matching objectives
+main,graph__10-1000-0.10-04_1,Quinton Benders,aux sub problem optimal with unscaled infeasibilities,solve_error,5072.000000000001,1.9026837348937988,verification successful | matching objectives
+main,graph__10-1000-0.10-04_1,Bounded Quinton Monolithic,integer optimal solution,optimal,2289.0,0.8590000001713634,verification successful | matching objectives
+main,graph__10-1000-0.10-04_1,Bounded Quinton Benders,time limit exceeded,constraint_violation,2340.4999999999995,3600.0013139247894,Channel constraint violation between a9 (32781-33421) and a5 (31080-31658) | matching objectives
+main,graph__10-1000-0.10-04_10,Bounded Monolithic,integer optimal solution,optimal,4702.0,0.23400000017136335,verification successful | matching objectives
+main,graph__10-1000-0.10-04_10,Bounded Benders,optimal solution,optimal,4702.000000000004,3.8868467807769775,verification successful | matching objectives
+main,graph__10-1000-0.10-04_10,Quinton Monolithic,integer optimal solution,optimal,4701.999999999999,0.21799999987706542,verification successful | matching objectives
+main,graph__10-1000-0.10-04_10,Quinton Benders,optimal solution,optimal,4702.0,15.617955207824707,verification successful | matching objectives
+main,graph__10-1000-0.10-04_10,Bounded Quinton Monolithic,integer optimal solution,optimal,4702.0,0.1880000000819564,verification successful | matching objectives
+main,graph__10-1000-0.10-04_10,Bounded Quinton Benders,optimal solution,optimal,4701.999999999999,1.3485803604125977,verification successful | matching objectives
+main,graph__10-1000-0.10-04_11,Bounded Monolithic,integer optimal solution,optimal,2917.0,1.2820000001229346,verification successful | matching objectives
+main,graph__10-1000-0.10-04_11,Bounded Benders,optimal solution,optimal,2916.9999999999986,31.90986394882202,verification successful | matching objectives
+main,graph__10-1000-0.10-04_11,Quinton Monolithic,integer optimal solution,optimal,2917.0,0.42199999978765845,verification successful | matching objectives
+main,graph__10-1000-0.10-04_11,Quinton Benders,time limit exceeded,time_limit,3011.0,3601.603533267975,verification successful | matching objectives
+main,graph__10-1000-0.10-04_11,Bounded Quinton Monolithic,integer optimal solution,optimal,2917.0,0.21799999987706542,verification successful | matching objectives
+main,graph__10-1000-0.10-04_11,Bounded Quinton Benders,optimal solution,optimal,2917.0000000000005,803.0901713371277,verification successful | matching objectives
+main,graph__10-1000-0.10-04_12,Bounded Monolithic,integer optimal solution,optimal,2857.0,0.5309999999590218,verification successful | matching objectives
+main,graph__10-1000-0.10-04_12,Bounded Benders,optimal solution,optimal,2857.0000000000023,45.673481941223145,verification successful | matching objectives
+main,graph__10-1000-0.10-04_12,Quinton Monolithic,integer optimal solution,optimal,2857.0,0.3440000000409782,verification successful | matching objectives
+main,graph__10-1000-0.10-04_12,Quinton Benders,time limit exceeded,time_limit,2931.0000000000005,3600.032544374466,verification successful | matching objectives
+main,graph__10-1000-0.10-04_12,Bounded Quinton Monolithic,integer optimal solution,optimal,2857.0,0.14100000029429793,verification successful | matching objectives
+main,graph__10-1000-0.10-04_12,Bounded Quinton Benders,optimal solution,optimal,2857.0,43.741674184799194,verification successful | matching objectives
+main,graph__10-1000-0.10-04_13,Bounded Monolithic,integer optimal solution,optimal,3211.0,0.39100000029429793,verification successful | matching objectives
+main,graph__10-1000-0.10-04_13,Bounded Benders,optimal solution,optimal,3211.0000000000014,12.101075172424316,verification successful | matching objectives
+main,graph__10-1000-0.10-04_13,Quinton Monolithic,integer optimal solution,optimal,3211.0000000000005,0.2190000000409782,verification successful | matching objectives
+main,graph__10-1000-0.10-04_13,Quinton Benders,dual sub problem optimal with unscaled infeasibilities,solve_error,6206.000000000001,0.3043036460876465,Verification failed
+main,graph__10-1000-0.10-04_13,Bounded Quinton Monolithic,"integer optimal, tolerance",deviating_objective,3220.000000000008,0.14099999982863665,verification successful | matching objectives
+main,graph__10-1000-0.10-04_13,Bounded Quinton Benders,optimal solution,optimal,3211.0000000000005,31.136155128479004,verification successful | matching objectives
+main,graph__10-1000-0.10-04_14,Bounded Monolithic,integer optimal solution,optimal,2753.0,0.45300000021234155,verification successful | matching objectives
+main,graph__10-1000-0.10-04_14,Bounded Benders,optimal solution,optimal,2753.0000000000023,41.150230169296265,verification successful | matching objectives
+main,graph__10-1000-0.10-04_14,Quinton Monolithic,integer optimal solution,optimal,2753.0000000000005,0.4070000001229346,verification successful | matching objectives
+main,graph__10-1000-0.10-04_14,Quinton Benders,optimal solution,optimal,2753.0,2401.403017759323,verification successful | matching objectives
+main,graph__10-1000-0.10-04_14,Bounded Quinton Monolithic,integer optimal solution,optimal,2753.0,0.25,verification successful | matching objectives
+main,graph__10-1000-0.10-04_14,Bounded Quinton Benders,optimal solution,optimal,2753.0,106.58373260498047,verification successful | matching objectives
+main,graph__10-1000-0.10-04_15,Bounded Monolithic,integer optimal solution,optimal,4420.0,0.23400000017136335,verification successful | matching objectives
+main,graph__10-1000-0.10-04_15,Bounded Benders,optimal solution,optimal,4420.000000000003,3.2354283332824707,verification successful | matching objectives
+main,graph__10-1000-0.10-04_15,Quinton Monolithic,integer optimal solution,optimal,4420.000000000001,0.11000000033527613,verification successful | matching objectives
+main,graph__10-1000-0.10-04_15,Quinton Benders,optimal solution,optimal,4420.0,0.28653669357299805,verification successful | matching objectives
+main,graph__10-1000-0.10-04_15,Bounded Quinton Monolithic,integer optimal solution,optimal,4420.000000000001,0.17200000025331974,verification successful | matching objectives
+main,graph__10-1000-0.10-04_15,Bounded Quinton Benders,optimal solution,optimal,4420.0,5.441776752471924,verification successful | matching objectives
+main,graph__10-1000-0.10-04_16,Bounded Monolithic,integer optimal solution,optimal,3686.0,0.23399999970570207,verification successful | matching objectives
+main,graph__10-1000-0.10-04_16,Bounded Benders,optimal solution,optimal,3686.000000000002,8.552729606628418,verification successful | matching objectives
+main,graph__10-1000-0.10-04_16,Quinton Monolithic,integer optimal solution,optimal,3686.0,0.14099999982863665,verification successful | matching objectives
+main,graph__10-1000-0.10-04_16,Quinton Benders,optimal solution,optimal,3686.000000000001,13.307424068450928,verification successful | matching objectives
+main,graph__10-1000-0.10-04_16,Bounded Quinton Monolithic,integer optimal solution,optimal,3686.0,0.17200000025331974,verification successful | matching objectives
+main,graph__10-1000-0.10-04_16,Bounded Quinton Benders,optimal solution,optimal,3686.000000000001,4.410025119781494,verification successful | matching objectives
+main,graph__10-1000-0.10-04_17,Bounded Monolithic,integer optimal solution,optimal,3880.0,0.3440000000409782,verification successful | matching objectives
+main,graph__10-1000-0.10-04_17,Bounded Benders,optimal solution,optimal,3880.0000000000023,9.87463116645813,verification successful | matching objectives
+main,graph__10-1000-0.10-04_17,Quinton Monolithic,integer optimal solution,optimal,3880.0,0.17200000025331974,verification successful | matching objectives
+main,graph__10-1000-0.10-04_17,Quinton Benders,optimal solution,optimal,3880.0,14.479889154434204,verification successful | matching objectives
+main,graph__10-1000-0.10-04_17,Bounded Quinton Monolithic,integer optimal solution,optimal,3879.9999999999973,0.1880000000819564,verification successful | matching objectives
+main,graph__10-1000-0.10-04_17,Bounded Quinton Benders,optimal solution,optimal,3880.0,1.3553378582000732,verification successful | matching objectives
+main,graph__10-1000-0.10-04_18,Bounded Monolithic,integer optimal solution,optimal,2769.0,0.2809999999590218,verification successful | matching objectives
+main,graph__10-1000-0.10-04_18,Bounded Benders,optimal solution,optimal,2769.000000000001,158.18504452705383,verification successful | matching objectives
+main,graph__10-1000-0.10-04_18,Quinton Monolithic,integer optimal solution,optimal,2769.0,1.016000000294298,verification successful | matching objectives
+main,graph__10-1000-0.10-04_18,Quinton Benders,aux sub problem optimal with unscaled infeasibilities,solve_error,6953.000273589288,0.48114800453186035,Verification failed
+main,graph__10-1000-0.10-04_18,Bounded Quinton Monolithic,integer optimal solution,optimal,2768.9999999999973,0.7029999997466803,verification successful | matching objectives
+main,graph__10-1000-0.10-04_18,Bounded Quinton Benders,optimal solution,optimal,2769.0,63.89367866516113,verification successful | matching objectives
+main,graph__10-1000-0.10-04_19,Bounded Monolithic,integer optimal solution,optimal,2577.0,0.7809999999590218,verification successful | matching objectives
+main,graph__10-1000-0.10-04_19,Bounded Benders,optimal solution,optimal,2577.000000000002,362.222060918808,verification successful | matching objectives
+main,graph__10-1000-0.10-04_19,Quinton Monolithic,"integer optimal, tolerance",optimal,2576.9999999999995,0.7970000002533197,verification successful | matching objectives
+main,graph__10-1000-0.10-04_19,Quinton Benders,time limit exceeded,time_limit,2765.0,3600.034595966339,verification successful | matching objectives
+main,graph__10-1000-0.10-04_19,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,2577.0,0.5,verification successful | matching objectives
+main,graph__10-1000-0.10-04_19,Bounded Quinton Benders,optimal solution,optimal,2577.0,214.2473602294922,verification successful | matching objectives
+main,graph__10-1000-0.10-04_2,Bounded Monolithic,integer optimal solution,optimal,2977.0,0.4059999999590218,verification successful | matching objectives
+main,graph__10-1000-0.10-04_2,Bounded Benders,optimal solution,optimal,2977.0000000000023,7.009260892868042,verification successful | matching objectives
+main,graph__10-1000-0.10-04_2,Quinton Monolithic,integer optimal solution,optimal,2976.9999999999995,0.21799999987706542,verification successful | matching objectives
+main,graph__10-1000-0.10-04_2,Quinton Benders,aux sub problem optimal with unscaled infeasibilities,solve_error,3898.0,46.91463375091553,verification successful | matching objectives
+main,graph__10-1000-0.10-04_2,Bounded Quinton Monolithic,integer optimal solution,optimal,2976.9999999999995,0.10900000017136335,verification successful | matching objectives
+main,graph__10-1000-0.10-04_2,Bounded Quinton Benders,optimal solution,optimal,2977.0,6.200253009796143,verification successful | matching objectives
+main,graph__10-1000-0.10-04_3,Bounded Monolithic,integer optimal solution,optimal,5134.0,0.2190000000409782,verification successful | matching objectives
+main,graph__10-1000-0.10-04_3,Bounded Benders,optimal solution,optimal,5134.000000000003,18.26804828643799,verification successful | matching objectives
+main,graph__10-1000-0.10-04_3,Quinton Monolithic,integer optimal solution,optimal,5133.999999999999,0.1869999999180436,verification successful | matching objectives
+main,graph__10-1000-0.10-04_3,Quinton Benders,optimal solution,optimal,5134.0,4.490848779678345,verification successful | matching objectives
+main,graph__10-1000-0.10-04_3,Bounded Quinton Monolithic,"integer optimal, tolerance",deviating_objective,5141.9999999999945,0.26599999982863665,verification successful | matching objectives
+main,graph__10-1000-0.10-04_3,Bounded Quinton Benders,optimal solution,deviating_objective,5155.999999999999,2.2305800914764404,verification successful | matching objectives
+main,graph__10-1000-0.10-04_4,Bounded Monolithic,integer optimal solution,optimal,3303.0,0.2809999999590218,verification successful | matching objectives
+main,graph__10-1000-0.10-04_4,Bounded Benders,optimal solution,optimal,3303.0000000000014,14.881882667541504,verification successful | matching objectives
+main,graph__10-1000-0.10-04_4,Quinton Monolithic,integer optimal solution,optimal,3303.0,0.21799999987706542,verification successful | matching objectives
+main,graph__10-1000-0.10-04_4,Quinton Benders,optimal solution,optimal,3303.0,1116.5983276367188,verification successful | matching objectives
+main,graph__10-1000-0.10-04_4,Bounded Quinton Monolithic,integer optimal solution,optimal,3302.9999999999995,0.17200000025331974,verification successful | matching objectives
+main,graph__10-1000-0.10-04_4,Bounded Quinton Benders,optimal solution,optimal,3303.0,9.37838888168335,verification successful | matching objectives
+main,graph__10-1000-0.10-04_5,Bounded Monolithic,integer optimal solution,optimal,3650.0,1.266000000294298,verification successful | matching objectives
+main,graph__10-1000-0.10-04_5,Bounded Benders,optimal solution,optimal,3650.0000000000027,25.06421160697937,verification successful | matching objectives
+main,graph__10-1000-0.10-04_5,Quinton Monolithic,integer optimal solution,optimal,3650.0000000000005,0.5779999997466803,verification successful | matching objectives
+main,graph__10-1000-0.10-04_5,Quinton Benders,optimal solution,optimal,3650.0000000000005,417.7006709575653,verification successful | matching objectives
+main,graph__10-1000-0.10-04_5,Bounded Quinton Monolithic,integer optimal solution,optimal,3649.9999999999995,0.4690000000409782,verification successful | matching objectives
+main,graph__10-1000-0.10-04_5,Bounded Quinton Benders,optimal solution,optimal,3650.0000000000005,14.95270299911499,verification successful | matching objectives
+main,graph__10-1000-0.10-04_6,Bounded Monolithic,integer optimal solution,optimal,3909.0,0.29600000008940697,verification successful | matching objectives
+main,graph__10-1000-0.10-04_6,Bounded Benders,optimal solution,optimal,3909.0000000000023,7.367250680923462,verification successful | matching objectives
+main,graph__10-1000-0.10-04_6,Quinton Monolithic,integer optimal solution,optimal,3909.0,0.23499999986961484,verification successful | matching objectives
+main,graph__10-1000-0.10-04_6,Quinton Benders,optimal solution,optimal,3908.999999999999,452.03268003463745,verification successful | matching objectives
+main,graph__10-1000-0.10-04_6,Bounded Quinton Monolithic,integer optimal solution,optimal,3909.0,0.10899999970570207,verification successful | matching objectives
+main,graph__10-1000-0.10-04_6,Bounded Quinton Benders,optimal solution,optimal,3909.0000000000005,1.6310992240905762,verification successful | matching objectives
+main,graph__10-1000-0.10-04_7,Bounded Monolithic,integer optimal solution,optimal,4595.0,0.26599999982863665,verification successful | matching objectives
+main,graph__10-1000-0.10-04_7,Bounded Benders,optimal solution,optimal,4595.000000000001,17.562973499298096,verification successful | matching objectives
+main,graph__10-1000-0.10-04_7,Quinton Monolithic,integer optimal solution,optimal,4594.999999999999,0.3429999998770654,verification successful | matching objectives
+main,graph__10-1000-0.10-04_7,Quinton Benders,dual sub problem optimal with unscaled infeasibilities,solve_error,5912.999999999998,3.1933319568634033,Verification failed
+main,graph__10-1000-0.10-04_7,Bounded Quinton Monolithic,integer optimal solution,optimal,4594.999999999989,0.1559999999590218,verification successful | matching objectives
+main,graph__10-1000-0.10-04_7,Bounded Quinton Benders,optimal solution,optimal,4595.000000000001,20.855862855911255,verification successful | matching objectives
+main,graph__10-1000-0.10-04_8,Bounded Monolithic,integer optimal solution,optimal,5911.0,0.1559999999590218,verification successful | matching objectives
+main,graph__10-1000-0.10-04_8,Bounded Benders,optimal solution,optimal,5911.000000000003,6.867697238922119,verification successful | matching objectives
+main,graph__10-1000-0.10-04_8,Quinton Monolithic,integer optimal solution,optimal,5911.000000000001,0.15700000012293458,verification successful | matching objectives
+main,graph__10-1000-0.10-04_8,Quinton Benders,optimal solution,optimal,5911.000000000001,0.7749059200286865,verification successful | matching objectives
+main,graph__10-1000-0.10-04_8,Bounded Quinton Monolithic,integer optimal solution,optimal,5911.000000000001,0.015999999828636646,verification successful | matching objectives
+main,graph__10-1000-0.10-04_8,Bounded Quinton Benders,optimal solution,optimal,5911.000000000001,4.145816326141357,verification successful | matching objectives
+main,graph__10-1000-0.10-04_9,Bounded Monolithic,integer optimal solution,optimal,4951.0,0.25,verification successful | matching objectives
+main,graph__10-1000-0.10-04_9,Bounded Benders,optimal solution,optimal,4951.000000000004,18.96287965774536,verification successful | matching objectives
+main,graph__10-1000-0.10-04_9,Quinton Monolithic,integer optimal solution,optimal,4951.0,0.20399999991059303,verification successful | matching objectives
+main,graph__10-1000-0.10-04_9,Quinton Benders,optimal solution,optimal,4951.0,7.498721361160278,verification successful | matching objectives
+main,graph__10-1000-0.10-04_9,Bounded Quinton Monolithic,integer optimal solution,optimal,4951.0,0.1880000000819564,verification successful | matching objectives
+main,graph__10-1000-0.10-04_9,Bounded Quinton Benders,optimal solution,optimal,4951.0,6.356445789337158,verification successful | matching objectives
+main,graph__15-1000-0.10-02_0,Bounded Monolithic,integer optimal solution,optimal,8766.0,0.375,verification successful | matching objectives
+main,graph__15-1000-0.10-02_0,Bounded Benders,optimal solution,optimal,8766.0,1.590090274810791,verification successful | matching objectives
+main,graph__15-1000-0.10-02_0,Quinton Monolithic,integer optimal solution,optimal,8765.999999999998,0.2190000000409782,verification successful | matching objectives
+main,graph__15-1000-0.10-02_0,Quinton Benders,optimal solution,deviating_objective,8827.0,228.73827600479126,verification successful | matching objectives
+main,graph__15-1000-0.10-02_0,Bounded Quinton Monolithic,"integer optimal, tolerance",deviating_objective,8808.99999999999,0.1869999999180436,verification successful | matching objectives
+main,graph__15-1000-0.10-02_0,Bounded Quinton Benders,optimal solution,deviating_objective,8814.0,1.6248602867126465,verification successful | matching objectives
+main,graph__15-1000-0.10-02_1,Bounded Monolithic,integer optimal solution,optimal,6852.0,1.9690000000409782,verification successful | matching objectives
+main,graph__15-1000-0.10-02_1,Bounded Benders,optimal solution,optimal,6852.0,2385.188265323639,verification successful | matching objectives
+main,graph__15-1000-0.10-02_1,Quinton Monolithic,"integer optimal, tolerance",optimal,6851.984254171013,1.9219999997876585,verification successful | matching objectives
+main,graph__15-1000-0.10-02_1,Quinton Benders,time limit exceeded,time_limit,7361.000000000001,3600.0604956150055,verification successful | matching objectives
+main,graph__15-1000-0.10-02_1,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,6852.000000000001,0.5159999998286366,verification successful | matching objectives
+main,graph__15-1000-0.10-02_1,Bounded Quinton Benders,time limit exceeded,time_limit,7478.000000000001,3600.195373773575,verification successful | matching objectives
+main,graph__15-1000-0.10-02_10,Bounded Monolithic,integer optimal solution,optimal,9579.0,0.5469999997876585,verification successful | matching objectives
+main,graph__15-1000-0.10-02_10,Bounded Benders,optimal solution,optimal,9578.999999999998,98.31593465805054,verification successful | matching objectives
+main,graph__15-1000-0.10-02_10,Quinton Monolithic,"integer optimal, tolerance",deviating_objective,9606.0,0.4380000000819564,verification successful | matching objectives
+main,graph__15-1000-0.10-02_10,Quinton Benders,optimal solution,optimal,9578.999999999998,66.95373964309692,verification successful | matching objectives
+main,graph__15-1000-0.10-02_10,Bounded Quinton Monolithic,integer optimal solution,optimal,9578.999999999996,0.29699999978765845,verification successful | matching objectives
+main,graph__15-1000-0.10-02_10,Bounded Quinton Benders,optimal solution,optimal,9578.999999999998,32.67880845069885,verification successful | matching objectives
+main,graph__15-1000-0.10-02_11,Bounded Monolithic,integer optimal solution,optimal,9667.0,0.875,verification successful | matching objectives
+main,graph__15-1000-0.10-02_11,Bounded Benders,optimal solution,optimal,9666.999999999998,573.3574135303497,verification successful | matching objectives
+main,graph__15-1000-0.10-02_11,Quinton Monolithic,"integer optimal, tolerance",optimal,9667.0,2.7030000002123415,verification successful | matching objectives
+main,graph__15-1000-0.10-02_11,Quinton Benders,optimal solution,deviating_objective,9669.999999999998,2361.2981123924255,verification successful | matching objectives
+main,graph__15-1000-0.10-02_11,Bounded Quinton Monolithic,"integer optimal, tolerance",deviating_objective,9669.999999999995,6.813000000081956,verification successful | matching objectives
+main,graph__15-1000-0.10-02_11,Bounded Quinton Benders,optimal solution,optimal,9667.0,638.8701224327087,verification successful | matching objectives
+main,graph__15-1000-0.10-02_12,Bounded Monolithic,time limit exceeded,time_limit,5922.0,3601.344000000041,verification successful | matching objectives
+main,graph__15-1000-0.10-02_12,Bounded Benders,time limit exceeded,time_limit,5922.0,3600.1095640659332,verification successful | matching objectives
+main,graph__15-1000-0.10-02_12,Quinton Monolithic,time limit exceeded,constraint_violation,6437.988604173952,3609.6720000002533,No-overlap constraint violation between a5 (3221-3727) and a11 (3725-4318) | matching objectives
+main,graph__15-1000-0.10-02_12,Quinton Benders,dual sub problem optimal with unscaled infeasibilities,solve_error,-0.0,0.24986672401428223,Verification failed
+main,graph__15-1000-0.10-02_12,Bounded Quinton Monolithic,time limit exceeded,time_limit,5921.999999999988,3604.5,verification successful | matching objectives
+main,graph__15-1000-0.10-02_12,Bounded Quinton Benders,time limit exceeded,time_limit,7101.999999999999,3600.1177349090576,verification successful | matching objectives
+main,graph__15-1000-0.10-02_13,Bounded Monolithic,integer optimal solution,optimal,6389.999999999999,40.125,verification successful | matching objectives
+main,graph__15-1000-0.10-02_13,Bounded Benders,time limit exceeded,time_limit,6389.999999999999,3600.210350751877,verification successful | matching objectives
+main,graph__15-1000-0.10-02_13,Quinton Monolithic,time limit exceeded,time_limit,6389.999999999999,3602.2660000002943,verification successful | matching objectives
+main,graph__15-1000-0.10-02_13,Quinton Benders,dual sub problem optimal with unscaled infeasibilities,solve_error,9266.000000000002,0.7384471893310547,Verification failed
+main,graph__15-1000-0.10-02_13,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,6389.999999999922,5.967999999877065,verification successful | matching objectives
+main,graph__15-1000-0.10-02_13,Bounded Quinton Benders,time limit exceeded,time_limit,7374.999999999998,3600.0325565338135,verification successful | matching objectives
+main,graph__15-1000-0.10-02_14,Bounded Monolithic,integer optimal solution,optimal,9183.999999999998,5.186999999918044,verification successful | matching objectives
+main,graph__15-1000-0.10-02_14,Bounded Benders,optimal solution,optimal,9183.999999999998,2824.8420219421387,verification successful | matching objectives
+main,graph__15-1000-0.10-02_14,Quinton Monolithic,"integer optimal, tolerance",optimal,9184.0,12.734000000171363,verification successful | matching objectives
+main,graph__15-1000-0.10-02_14,Quinton Benders,time limit exceeded,time_limit,9376.0,3600.0969128608704,verification successful | matching objectives
+main,graph__15-1000-0.10-02_14,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,9184.0,7.516000000294298,verification successful | matching objectives
+main,graph__15-1000-0.10-02_14,Bounded Quinton Benders,time limit exceeded,time_limit,9302.0,3600.0411171913147,verification successful | matching objectives
+main,graph__15-1000-0.10-02_15,Bounded Monolithic,integer optimal solution,optimal,9208.0,0.7969999997876585,verification successful | matching objectives
+main,graph__15-1000-0.10-02_15,Bounded Benders,optimal solution,optimal,9208.0,318.10964918136597,verification successful | matching objectives
+main,graph__15-1000-0.10-02_15,Quinton Monolithic,"integer optimal, tolerance",constraint_violation,9211.341935483875,0.5619999999180436,No-overlap constraint violation between a9 (7723-8371) and a4 (8367-9211) | matching objectives
+main,graph__15-1000-0.10-02_15,Quinton Benders,optimal solution,optimal,9208.0,262.5728590488434,verification successful | matching objectives
+main,graph__15-1000-0.10-02_15,Bounded Quinton Monolithic,"integer optimal, tolerance",deviating_objective,9281.0,0.4679999998770654,verification successful | matching objectives
+main,graph__15-1000-0.10-02_15,Bounded Quinton Benders,optimal solution,deviating_objective,9281.000000000002,1.3179192543029785,verification successful | matching objectives
+main,graph__15-1000-0.10-02_16,Bounded Monolithic,time limit exceeded,time_limit,6205.0,3600.530999999959,verification successful | matching objectives
+main,graph__15-1000-0.10-02_16,Bounded Benders,time limit exceeded,time_limit,6290.0,3600.4415106773376,verification successful | matching objectives
+main,graph__15-1000-0.10-02_16,Quinton Monolithic,time limit exceeded,constraint_violation,6201.669552669551,3609.436999999918,No-overlap constraint violation between a4 (3979-5014) and a13 (16141984-16142946) | matching objectives
+main,graph__15-1000-0.10-02_16,Quinton Benders,aux sub problem optimal with unscaled infeasibilities,solve_error,9251.0,5.7680981159210205,Verification failed
+main,graph__15-1000-0.10-02_16,Bounded Quinton Monolithic,time limit exceeded,constraint_violation,6200.000000000005,3604.3279999997467,No-overlap constraint violation between a6 (5314-5628) and a5 (5623-6200) | matching objectives
+main,graph__15-1000-0.10-02_16,Bounded Quinton Benders,time limit exceeded,time_limit,8199.000000000015,3602.8570618629456,verification successful | matching objectives
+main,graph__15-1000-0.10-02_17,Bounded Monolithic,integer optimal solution,optimal,7536.0,4.844000000040978,verification successful | matching objectives
+main,graph__15-1000-0.10-02_17,Bounded Benders,optimal solution,optimal,7535.999999999998,1610.261955022812,verification successful | matching objectives
+main,graph__15-1000-0.10-02_17,Quinton Monolithic,"integer optimal, tolerance",optimal,7535.999999999998,1.3440000000409782,verification successful | matching objectives
+main,graph__15-1000-0.10-02_17,Quinton Benders,time limit exceeded,time_limit,7968.999999999999,3602.121198415756,verification successful | matching objectives
+main,graph__15-1000-0.10-02_17,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,7536.000000000002,1.8119999999180436,verification successful | matching objectives
+main,graph__15-1000-0.10-02_17,Bounded Quinton Benders,optimal solution,optimal,7536.0,1941.9431550502777,verification successful | matching objectives
+main,graph__15-1000-0.10-02_18,Bounded Monolithic,"integer optimal, tolerance",optimal,6207.999999999976,2090.9210000000894,verification successful | matching objectives
+main,graph__15-1000-0.10-02_18,Bounded Benders,time limit exceeded,time_limit,6208.0,3600.465540409088,verification successful | matching objectives
+main,graph__15-1000-0.10-02_18,Quinton Monolithic,time limit exceeded,constraint_violation,6203.972222222225,3603.469000000041,No-overlap constraint violation between a8 (4575-5445) and a5 (5441-6204) | matching objectives
+main,graph__15-1000-0.10-02_18,Quinton Benders,time limit exceeded,time_limit,9383.000000000002,3603.5419006347656,verification successful | matching objectives
+main,graph__15-1000-0.10-02_18,Bounded Quinton Monolithic,"integer optimal, tolerance",constraint_violation,6202.000000000007,858.8589999997057,No-overlap constraint violation between a1 (5332-6208) and a14 (0-817) | matching objectives
+main,graph__15-1000-0.10-02_18,Bounded Quinton Benders,time limit exceeded,time_limit,7706.999999999999,3600.0495884418488,verification successful | matching objectives
+main,graph__15-1000-0.10-02_19,Bounded Monolithic,time limit exceeded,time_limit,6301.999999999998,3600.780999999959,verification successful | matching objectives
+main,graph__15-1000-0.10-02_19,Bounded Benders,time limit exceeded,time_limit,7471.0,3600.794368982315,verification successful | matching objectives
+main,graph__15-1000-0.10-02_19,Quinton Monolithic,time limit exceeded,constraint_violation,6298.999999999996,3608.530999999959,No-overlap constraint violation between a7 (4662-5940) and a11 (12236-13321) | matching objectives
+main,graph__15-1000-0.10-02_19,Quinton Benders,time limit exceeded,time_limit,8184.999999999998,3605.384851694107,verification successful | matching objectives
+main,graph__15-1000-0.10-02_19,Bounded Quinton Monolithic,time limit exceeded,constraint_violation,6298.95775010906,3602.907000000123,No-overlap constraint violation between a9 (6654-7903) and a0 (1601-2304) | matching objectives
+main,graph__15-1000-0.10-02_19,Bounded Quinton Benders,time limit exceeded,time_limit,6301.999999999999,3600.0421442985535,verification successful | matching objectives
+main,graph__15-1000-0.10-02_2,Bounded Monolithic,"integer optimal, tolerance",optimal,6812.999999999998,64.625,verification successful | matching objectives
+main,graph__15-1000-0.10-02_2,Bounded Benders,time limit exceeded,time_limit,6819.0,3600.2325913906097,verification successful | matching objectives
+main,graph__15-1000-0.10-02_2,Quinton Monolithic,"integer optimal, tolerance",optimal,6813.0,55.53099999995902,verification successful | matching objectives
+main,graph__15-1000-0.10-02_2,Quinton Benders,time limit exceeded,time_limit,7495.999999999999,3602.3916380405426,verification successful | matching objectives
+main,graph__15-1000-0.10-02_2,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,6813.0,13.157000000122935,verification successful | matching objectives
+main,graph__15-1000-0.10-02_2,Bounded Quinton Benders,time limit exceeded,time_limit,6871.000000000001,3600.052378177643,verification successful | matching objectives
+main,graph__15-1000-0.10-02_3,Bounded Monolithic,integer optimal solution,optimal,7961.0,3.2030000002123415,verification successful | matching objectives
+main,graph__15-1000-0.10-02_3,Bounded Benders,optimal solution,optimal,7961.0,268.92378759384155,verification successful | matching objectives
+main,graph__15-1000-0.10-02_3,Quinton Monolithic,time limit exceeded,time_limit,7961.0,3600.030999999959,verification successful | matching objectives
+main,graph__15-1000-0.10-02_3,Quinton Benders,dual sub problem optimal with unscaled infeasibilities,solve_error,11083.0,0.6678669452667236,Verification failed
+main,graph__15-1000-0.10-02_3,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,7960.992484207119,11.264999999664724,verification successful | matching objectives
+main,graph__15-1000-0.10-02_3,Bounded Quinton Benders,time limit exceeded,time_limit,7961.0,3600.670642852783,verification successful | matching objectives
+main,graph__15-1000-0.10-02_4,Bounded Monolithic,integer optimal solution,optimal,6962.0,1.4529999997466803,verification successful | matching objectives
+main,graph__15-1000-0.10-02_4,Bounded Benders,optimal solution,optimal,6962.0,433.8334677219391,verification successful | matching objectives
+main,graph__15-1000-0.10-02_4,Quinton Monolithic,"integer optimal, tolerance",optimal,6962.0,0.5940000000409782,verification successful | matching objectives
+main,graph__15-1000-0.10-02_4,Quinton Benders,time limit exceeded,time_limit,7528.0,3600.037273645401,verification successful | matching objectives
+main,graph__15-1000-0.10-02_4,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,6962.000000000001,0.671000000089407,verification successful | matching objectives
+main,graph__15-1000-0.10-02_4,Bounded Quinton Benders,optimal solution,optimal,6962.0,1837.5428953170776,verification successful | matching objectives
+main,graph__15-1000-0.10-02_5,Bounded Monolithic,integer optimal solution,optimal,7475.0,5.092999999877065,verification successful | matching objectives
+main,graph__15-1000-0.10-02_5,Bounded Benders,optimal solution,optimal,7474.999999999998,422.8092632293701,verification successful | matching objectives
+main,graph__15-1000-0.10-02_5,Quinton Monolithic,"integer optimal, tolerance",optimal,7474.999999999998,1.8440000000409782,verification successful | matching objectives
+main,graph__15-1000-0.10-02_5,Quinton Benders,optimal solution,deviating_objective,8211.0,18.56564497947693,verification successful | matching objectives
+main,graph__15-1000-0.10-02_5,Bounded Quinton Monolithic,"integer optimal, tolerance",deviating_objective,7514.984546544767,2.5469999997876585,verification successful | matching objectives
+main,graph__15-1000-0.10-02_5,Bounded Quinton Benders,time limit exceeded,time_limit,8385.0,3600.041586637497,verification successful | matching objectives
+main,graph__15-1000-0.10-02_6,Bounded Monolithic,integer optimal solution,optimal,8222.0,2.984999999869615,verification successful | matching objectives
+main,graph__15-1000-0.10-02_6,Bounded Benders,optimal solution,optimal,8221.999999999998,703.5503098964691,verification successful | matching objectives
+main,graph__15-1000-0.10-02_6,Quinton Monolithic,"integer optimal, tolerance",optimal,8222.000000000002,1.75,verification successful | matching objectives
+main,graph__15-1000-0.10-02_6,Quinton Benders,time limit exceeded,time_limit,8960.999999999998,3600.035495996475,verification successful | matching objectives
+main,graph__15-1000-0.10-02_6,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,8222.000000000002,0.7339999997057021,verification successful | matching objectives
+main,graph__15-1000-0.10-02_6,Bounded Quinton Benders,optimal solution,optimal,8222.0,1825.7342655658722,verification successful | matching objectives
+main,graph__15-1000-0.10-02_7,Bounded Monolithic,integer optimal solution,optimal,7051.0,0.9840000001713634,verification successful | matching objectives
+main,graph__15-1000-0.10-02_7,Bounded Benders,optimal solution,optimal,7051.0,1413.9856278896332,verification successful | matching objectives
+main,graph__15-1000-0.10-02_7,Quinton Monolithic,integer optimal solution,optimal,7050.999999999998,5.859000000171363,verification successful | matching objectives
+main,graph__15-1000-0.10-02_7,Quinton Benders,aux sub problem optimal with unscaled infeasibilities,solve_error,8600.0,5.677685499191284,Verification failed
+main,graph__15-1000-0.10-02_7,Bounded Quinton Monolithic,integer optimal solution,optimal,7050.999999999995,11.359000000171363,verification successful | matching objectives
+main,graph__15-1000-0.10-02_7,Bounded Quinton Benders,time limit exceeded,time_limit,7425.000000000002,3600.0840270519257,verification successful | matching objectives
+main,graph__15-1000-0.10-02_8,Bounded Monolithic,integer optimal solution,optimal,7151.0,160.71900000004098,verification successful | matching objectives
+main,graph__15-1000-0.10-02_8,Bounded Benders,time limit exceeded,time_limit,7150.999999999998,3600.593698978424,verification successful | matching objectives
+main,graph__15-1000-0.10-02_8,Quinton Monolithic,"integer optimal, tolerance",constraint_violation,7148.205211726372,81.98400000017136,No-overlap constraint violation between a4 (2833-3691) and a14 (3688-4887) | matching objectives
+main,graph__15-1000-0.10-02_8,Quinton Benders,time limit exceeded,time_limit,10634.999999999998,3600.0110507011414,verification successful | matching objectives
+main,graph__15-1000-0.10-02_8,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,7150.971585360352,73.81199999991804,verification successful | matching objectives
+main,graph__15-1000-0.10-02_8,Bounded Quinton Benders,time limit exceeded,time_limit,8219.999999999998,3600.0300376415253,verification successful | matching objectives
+main,graph__15-1000-0.10-02_9,Bounded Monolithic,"integer optimal, tolerance",optimal,5841.0,13.5,verification successful | matching objectives
+main,graph__15-1000-0.10-02_9,Bounded Benders,time limit exceeded,time_limit,5841.0,3600.1145889759064,verification successful | matching objectives
+main,graph__15-1000-0.10-02_9,Quinton Monolithic,"integer optimal, tolerance",optimal,5841.0,14.266000000294298,verification successful | matching objectives
+main,graph__15-1000-0.10-02_9,Quinton Benders,time limit exceeded,time_limit,7369.0,3601.965348958969,verification successful | matching objectives
+main,graph__15-1000-0.10-02_9,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,5841.0,6.405999999959022,verification successful | matching objectives
+main,graph__15-1000-0.10-02_9,Bounded Quinton Benders,time limit exceeded,time_limit,6006.999999999999,3600.0644500255585,verification successful | matching objectives
+main,graph__15-1000-0.10-03_0,Bounded Monolithic,integer optimal solution,optimal,7002.0,0.9369999999180436,verification successful | matching objectives
+main,graph__15-1000-0.10-03_0,Bounded Benders,optimal solution,optimal,7001.999999999998,492.16269516944885,verification successful | matching objectives
+main,graph__15-1000-0.10-03_0,Quinton Monolithic,integer optimal solution,optimal,7002.000000000002,0.8900000001303852,verification successful | matching objectives
+main,graph__15-1000-0.10-03_0,Quinton Benders,time limit exceeded,time_limit,8435.0,3601.912206888199,verification successful | matching objectives
+main,graph__15-1000-0.10-03_0,Bounded Quinton Monolithic,integer optimal solution,optimal,7002.0,0.5940000000409782,verification successful | matching objectives
+main,graph__15-1000-0.10-03_0,Bounded Quinton Benders,time limit exceeded,time_limit,7369.0,3600.0596256256104,verification successful | matching objectives
+main,graph__15-1000-0.10-03_1,Bounded Monolithic,integer optimal solution,optimal,7615.0,0.6869999999180436,verification successful | matching objectives
+main,graph__15-1000-0.10-03_1,Bounded Benders,optimal solution,optimal,7614.999999999999,171.17975187301636,verification successful | matching objectives
+main,graph__15-1000-0.10-03_1,Quinton Monolithic,"integer optimal, tolerance",deviating_objective,7629.0,0.4070000001229346,verification successful | matching objectives
+main,graph__15-1000-0.10-03_1,Quinton Benders,time limit exceeded,time_limit,8504.0,3600.0435910224915,verification successful | matching objectives
+main,graph__15-1000-0.10-03_1,Bounded Quinton Monolithic,"integer optimal, tolerance",deviating_objective,7629.000000000001,0.5780000002123415,verification successful | matching objectives
+main,graph__15-1000-0.10-03_1,Bounded Quinton Benders,optimal solution,deviating_objective,7664.999999999998,4.575912952423096,verification successful | matching objectives
+main,graph__15-1000-0.10-03_10,Bounded Monolithic,integer optimal solution,optimal,3989.999999999998,8.140999999828637,verification successful | matching objectives
+main,graph__15-1000-0.10-03_10,Bounded Benders,optimal solution,optimal,3989.999999999998,925.2115981578827,verification successful | matching objectives
+main,graph__15-1000-0.10-03_10,Quinton Monolithic,time limit exceeded,time_limit,4011.000000000003,3600.0469999997877,verification successful | matching objectives
+main,graph__15-1000-0.10-03_10,Quinton Benders,aux sub problem infeasible,solve_error,7170.0,2.2476272583007812,Verification failed
+main,graph__15-1000-0.10-03_10,Bounded Quinton Monolithic,integer optimal solution,optimal,3989.999999999956,1.2970000002533197,verification successful | matching objectives
+main,graph__15-1000-0.10-03_10,Bounded Quinton Benders,time limit exceeded,time_limit,4950.0,3601.2531640529633,verification successful | matching objectives
+main,graph__15-1000-0.10-03_11,Bounded Monolithic,integer optimal solution,optimal,5523.0,5.4219999997876585,verification successful | matching objectives
+main,graph__15-1000-0.10-03_11,Bounded Benders,optimal solution,optimal,5522.999999999999,2321.8195180892944,verification successful | matching objectives
+main,graph__15-1000-0.10-03_11,Quinton Monolithic,integer optimal solution,optimal,5523.000000000001,1.2659999998286366,verification successful | matching objectives
+main,graph__15-1000-0.10-03_11,Quinton Benders,time limit exceeded,time_limit,7088.999999999999,3603.903399705887,verification successful | matching objectives
+main,graph__15-1000-0.10-03_11,Bounded Quinton Monolithic,integer optimal solution,optimal,5522.999999999999,0.5940000000409782,verification successful | matching objectives
+main,graph__15-1000-0.10-03_11,Bounded Quinton Benders,time limit exceeded,time_limit,6053.0,3600.0627343654633,verification successful | matching objectives
+main,graph__15-1000-0.10-03_12,Bounded Monolithic,integer optimal solution,optimal,4412.0,13.686999999918044,verification successful | matching objectives
+main,graph__15-1000-0.10-03_12,Bounded Benders,optimal solution,optimal,4412.0,2841.6052782535553,verification successful | matching objectives
+main,graph__15-1000-0.10-03_12,Quinton Monolithic,time limit exceeded,time_limit,4412.0,3600.030999999959,verification successful | matching objectives
+main,graph__15-1000-0.10-03_12,Quinton Benders,dual sub problem optimal with unscaled infeasibilities,solve_error,9223.0,0.6715235710144043,Verification failed
+main,graph__15-1000-0.10-03_12,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,4412.000000000017,23.967999999877065,verification successful | matching objectives
+main,graph__15-1000-0.10-03_12,Bounded Quinton Benders,time limit exceeded,time_limit,4979.999999999999,3600.0684802532196,verification successful | matching objectives
+main,graph__15-1000-0.10-03_13,Bounded Monolithic,integer optimal solution,optimal,6396.0,0.7660000002942979,verification successful | matching objectives
+main,graph__15-1000-0.10-03_13,Bounded Benders,optimal solution,optimal,6395.999999999998,225.86293482780457,verification successful | matching objectives
+main,graph__15-1000-0.10-03_13,Quinton Monolithic,integer optimal solution,optimal,6396.0,0.8440000000409782,verification successful | matching objectives
+main,graph__15-1000-0.10-03_13,Quinton Benders,time limit exceeded,time_limit,9774.0,3603.20859003067,verification successful | matching objectives
+main,graph__15-1000-0.10-03_13,Bounded Quinton Monolithic,integer optimal solution,optimal,6396.0,0.39099999982863665,verification successful | matching objectives
+main,graph__15-1000-0.10-03_13,Bounded Quinton Benders,optimal solution,deviating_objective,6432.0,143.40183067321777,verification successful | matching objectives
+main,graph__15-1000-0.10-03_14,Bounded Monolithic,integer optimal solution,optimal,6559.0,1.4850000003352761,verification successful | matching objectives
+main,graph__15-1000-0.10-03_14,Bounded Benders,optimal solution,optimal,6558.999999999997,277.4243059158325,verification successful | matching objectives
+main,graph__15-1000-0.10-03_14,Quinton Monolithic,"integer optimal, tolerance",optimal,6558.999999999998,13.641000000294298,verification successful | matching objectives
+main,graph__15-1000-0.10-03_14,Quinton Benders,time limit exceeded,time_limit,6696.0,3600.035183906555,verification successful | matching objectives
+main,graph__15-1000-0.10-03_14,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,6558.999999999996,8.453999999910593,verification successful | matching objectives
+main,graph__15-1000-0.10-03_14,Bounded Quinton Benders,time limit exceeded,time_limit,6621.0,3600.0552175045013,verification successful | matching objectives
+main,graph__15-1000-0.10-03_15,Bounded Monolithic,integer optimal solution,optimal,5042.0,8.203000000212342,verification successful | matching objectives
+main,graph__15-1000-0.10-03_15,Bounded Benders,optimal solution,optimal,5041.999999999997,1342.697457075119,verification successful | matching objectives
+main,graph__15-1000-0.10-03_15,Quinton Monolithic,"integer optimal, tolerance",optimal,5041.999999999998,58.813000000081956,verification successful | matching objectives
+main,graph__15-1000-0.10-03_15,Quinton Benders,time limit exceeded,time_limit,7554.999999999998,3603.8549032211304,verification successful | matching objectives
+main,graph__15-1000-0.10-03_15,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,5041.999999999998,16.04699999978766,verification successful | matching objectives
+main,graph__15-1000-0.10-03_15,Bounded Quinton Benders,time limit exceeded,time_limit,5538.000000000001,3600.061266899109,verification successful | matching objectives
+main,graph__15-1000-0.10-03_16,Bounded Monolithic,integer optimal solution,optimal,5836.0,1.1570000001229346,verification successful | matching objectives
+main,graph__15-1000-0.10-03_16,Bounded Benders,optimal solution,optimal,5835.999999999997,476.590913772583,verification successful | matching objectives
+main,graph__15-1000-0.10-03_16,Quinton Monolithic,"integer optimal, tolerance",deviating_objective,5836.999999999997,3.219000000040978,verification successful | matching objectives
+main,graph__15-1000-0.10-03_16,Quinton Benders,optimal solution,deviating_objective,8855.999999999998,0.6033432483673096,verification successful | matching objectives
+main,graph__15-1000-0.10-03_16,Bounded Quinton Monolithic,integer optimal solution,optimal,5836.0000000000055,0.7809999999590218,verification successful | matching objectives
+main,graph__15-1000-0.10-03_16,Bounded Quinton Benders,optimal solution,optimal,5836.0,3220.1150419712067,verification successful | matching objectives
+main,graph__15-1000-0.10-03_17,Bounded Monolithic,integer optimal solution,optimal,4739.999999999997,2.1409999998286366,verification successful | matching objectives
+main,graph__15-1000-0.10-03_17,Bounded Benders,time limit exceeded,time_limit,5435.5,3600.2273313999176,verification successful | matching objectives
+main,graph__15-1000-0.10-03_17,Quinton Monolithic,time limit exceeded,time_limit,4928.0,3600.0469999997877,verification successful | matching objectives
+main,graph__15-1000-0.10-03_17,Quinton Benders,dual sub problem optimal with unscaled infeasibilities,solve_error,11098.001417299214,2.4353909492492676,Verification failed
+main,graph__15-1000-0.10-03_17,Bounded Quinton Monolithic,integer optimal solution,optimal,4740.000000000026,12.969000000040978,verification successful | matching objectives
+main,graph__15-1000-0.10-03_17,Bounded Quinton Benders,time limit exceeded,time_limit,5386.999999999999,3602.1147298812866,verification successful | matching objectives
+main,graph__15-1000-0.10-03_18,Bounded Monolithic,integer optimal solution,optimal,4347.0,10.015999999828637,verification successful | matching objectives
+main,graph__15-1000-0.10-03_18,Bounded Benders,time limit exceeded,time_limit,4456.999999999998,3600.4668605327606,verification successful | matching objectives
+main,graph__15-1000-0.10-03_18,Quinton Monolithic,"integer optimal, tolerance",optimal,4346.999999999996,93.1410000002943,verification successful | matching objectives
+main,graph__15-1000-0.10-03_18,Quinton Benders,time limit exceeded,time_limit,6805.0,3603.822182416916,verification successful | matching objectives
+main,graph__15-1000-0.10-03_18,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,4347.0,31.969000000040978,verification successful | matching objectives
+main,graph__15-1000-0.10-03_18,Bounded Quinton Benders,time limit exceeded,time_limit,5224.999999999999,3600.057870388031,verification successful | matching objectives
+main,graph__15-1000-0.10-03_19,Bounded Monolithic,integer optimal solution,optimal,5511.0,3.25,verification successful | matching objectives
+main,graph__15-1000-0.10-03_19,Bounded Benders,optimal solution,optimal,5510.999999999997,371.6964011192322,verification successful | matching objectives
+main,graph__15-1000-0.10-03_19,Quinton Monolithic,integer optimal solution,optimal,5511.0,1.9529999997466803,verification successful | matching objectives
+main,graph__15-1000-0.10-03_19,Quinton Benders,aux sub problem optimal with unscaled infeasibilities,solve_error,7419.999999999999,0.8475179672241211,verification successful | matching objectives
+main,graph__15-1000-0.10-03_19,Bounded Quinton Monolithic,integer optimal solution,optimal,5511.0,0.6570000001229346,verification successful | matching objectives
+main,graph__15-1000-0.10-03_19,Bounded Quinton Benders,time limit exceeded,time_limit,5792.999999999999,3600.0484340190887,verification successful | matching objectives
+main,graph__15-1000-0.10-03_2,Bounded Monolithic,integer optimal solution,optimal,4685.0,13.171000000089407,verification successful | matching objectives
+main,graph__15-1000-0.10-03_2,Bounded Benders,time limit exceeded,time_limit,4684.999999999998,3600.4376525878906,verification successful | matching objectives
+main,graph__15-1000-0.10-03_2,Quinton Monolithic,"integer optimal, tolerance",optimal,4684.999999999999,20.42200000025332,verification successful | matching objectives
+main,graph__15-1000-0.10-03_2,Quinton Benders,time limit exceeded,time_limit,7313.000000000003,3603.1340634822845,verification successful | matching objectives
+main,graph__15-1000-0.10-03_2,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,4684.999999999999,4.717999999877065,verification successful | matching objectives
+main,graph__15-1000-0.10-03_2,Bounded Quinton Benders,time limit exceeded,time_limit,5244.0,3600.076719522476,verification successful | matching objectives
+main,graph__15-1000-0.10-03_3,Bounded Monolithic,time limit exceeded,time_limit,3875.9999999999995,3601.594000000041,verification successful | matching objectives
+main,graph__15-1000-0.10-03_3,Bounded Benders,time limit exceeded,time_limit,4912.999999999999,3600.0157101154327,verification successful | matching objectives
+main,graph__15-1000-0.10-03_3,Quinton Monolithic,time limit exceeded,time_limit,4043.000000000878,3605.188000000082,verification successful | matching objectives
+main,graph__15-1000-0.10-03_3,Quinton Benders,optimal solution,constraint_violation,10717.0007510691,0.3235607147216797,No-overlap constraint violation between a1 (3051-4025) and a3 (10716968915022-10716968916007) | matching objectives
+main,graph__15-1000-0.10-03_3,Bounded Quinton Monolithic,time limit exceeded,time_limit,3863.9999999999754,3605.9530000002123,verification successful | matching objectives
+main,graph__15-1000-0.10-03_3,Bounded Quinton Benders,time limit exceeded,time_limit,6499.0,3602.3901455402374,verification successful | matching objectives
+main,graph__15-1000-0.10-03_4,Bounded Monolithic,integer optimal solution,optimal,6691.0,1.2350000003352761,verification successful | matching objectives
+main,graph__15-1000-0.10-03_4,Bounded Benders,optimal solution,optimal,6691.000000000003,229.62149620056152,verification successful | matching objectives
+main,graph__15-1000-0.10-03_4,Quinton Monolithic,integer optimal solution,optimal,6691.000000000002,1.9840000001713634,verification successful | matching objectives
+main,graph__15-1000-0.10-03_4,Quinton Benders,aux sub problem optimal with unscaled infeasibilities,solve_error,8858.0,5.510881423950195,Verification failed
+main,graph__15-1000-0.10-03_4,Bounded Quinton Monolithic,integer optimal solution,optimal,6690.999999999999,0.7190000000409782,verification successful | matching objectives
+main,graph__15-1000-0.10-03_4,Bounded Quinton Benders,time limit exceeded,time_limit,6953.0,3600.074637413025,verification successful | matching objectives
+main,graph__15-1000-0.10-03_5,Bounded Monolithic,integer optimal solution,optimal,7364.0,1.7190000000409782,verification successful | matching objectives
+main,graph__15-1000-0.10-03_5,Bounded Benders,optimal solution,optimal,7363.999999999996,84.62459325790405,verification successful | matching objectives
+main,graph__15-1000-0.10-03_5,Quinton Monolithic,integer optimal solution,optimal,7363.999999999999,1.625,verification successful | matching objectives
+main,graph__15-1000-0.10-03_5,Quinton Benders,aux sub problem optimal with unscaled infeasibilities,solve_error,7996.000059574843,3.960179090499878,verification successful | matching objectives
+main,graph__15-1000-0.10-03_5,Bounded Quinton Monolithic,integer optimal solution,optimal,7363.999999999999,0.7970000002533197,verification successful | matching objectives
+main,graph__15-1000-0.10-03_5,Bounded Quinton Benders,optimal solution,optimal,7363.999999999999,84.07624769210815,verification successful | matching objectives
+main,graph__15-1000-0.10-03_6,Bounded Monolithic,integer optimal solution,optimal,4347.0,1.4369999999180436,verification successful | matching objectives
+main,graph__15-1000-0.10-03_6,Bounded Benders,optimal solution,optimal,4346.999999999997,427.9622745513916,verification successful | matching objectives
+main,graph__15-1000-0.10-03_6,Quinton Monolithic,integer optimal solution,optimal,4347.000000000001,11.5,verification successful | matching objectives
+main,graph__15-1000-0.10-03_6,Quinton Benders,dual sub problem optimal with unscaled infeasibilities,solve_error,6433.000000000001,4.268829584121704,Verification failed
+main,graph__15-1000-0.10-03_6,Bounded Quinton Monolithic,integer optimal solution,optimal,4346.999999999993,1.016000000294298,verification successful | matching objectives
+main,graph__15-1000-0.10-03_6,Bounded Quinton Benders,time limit exceeded,time_limit,4800.999999999997,3600.04439163208,verification successful | matching objectives
+main,graph__15-1000-0.10-03_7,Bounded Monolithic,integer optimal solution,optimal,5576.0,32.53099999995902,verification successful | matching objectives
+main,graph__15-1000-0.10-03_7,Bounded Benders,optimal solution,optimal,5576.000000000001,171.16374325752258,verification successful | matching objectives
+main,graph__15-1000-0.10-03_7,Quinton Monolithic,time limit exceeded,time_limit,5575.996700016793,3601.875,verification successful | matching objectives
+main,graph__15-1000-0.10-03_7,Quinton Benders,aux sub problem optimal with unscaled infeasibilities,solve_error,7867.000000000247,1.1366488933563232,Verification failed
+main,graph__15-1000-0.10-03_7,Bounded Quinton Monolithic,time limit exceeded,time_limit,5576.000000000002,3600.0460000000894,verification successful | matching objectives
+main,graph__15-1000-0.10-03_7,Bounded Quinton Benders,time limit exceeded,time_limit,5936.999999999999,3607.666177749634,verification successful | matching objectives
+main,graph__15-1000-0.10-03_8,Bounded Monolithic,time limit exceeded,time_limit,3602.0,3600.938000000082,verification successful | matching objectives
+main,graph__15-1000-0.10-03_8,Bounded Benders,time limit exceeded,time_limit,4085.0,3601.122657060623,verification successful | matching objectives
+main,graph__15-1000-0.10-03_8,Quinton Monolithic,time limit exceeded,time_limit,3843.9999999999995,3606.907000000123,verification successful | matching objectives
+main,graph__15-1000-0.10-03_8,Quinton Benders,aux sub problem optimal with unscaled infeasibilities,solve_error,6197.000100999607,3.156308889389038,Verification failed
+main,graph__15-1000-0.10-03_8,Bounded Quinton Monolithic,time limit exceeded,time_limit,3638.0,3602.9850000003353,verification successful | matching objectives
+main,graph__15-1000-0.10-03_8,Bounded Quinton Benders,time limit exceeded,time_limit,4292.000000000008,3600.022120952606,verification successful | matching objectives
+main,graph__15-1000-0.10-03_9,Bounded Monolithic,integer optimal solution,optimal,5193.0,3.3119999999180436,verification successful | matching objectives
+main,graph__15-1000-0.10-03_9,Bounded Benders,optimal solution,optimal,5192.999999999999,649.8484869003296,verification successful | matching objectives
+main,graph__15-1000-0.10-03_9,Quinton Monolithic,"integer optimal, tolerance",optimal,5192.999999999999,3.5,verification successful | matching objectives
+main,graph__15-1000-0.10-03_9,Quinton Benders,time limit exceeded,time_limit,8686.999999999998,3612.8630890846252,verification successful | matching objectives
+main,graph__15-1000-0.10-03_9,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,5193.0,1.3599999998696148,verification successful | matching objectives
+main,graph__15-1000-0.10-03_9,Bounded Quinton Benders,optimal solution,optimal,5193.0,3563.462635278702,verification successful | matching objectives
+main,graph__15-1000-0.10-04_0,Bounded Monolithic,integer optimal solution,optimal,6240.0,0.8440000000409782,verification successful | matching objectives
+main,graph__15-1000-0.10-04_0,Bounded Benders,optimal solution,optimal,6240.000000000007,38.64393353462219,verification successful | matching objectives
+main,graph__15-1000-0.10-04_0,Quinton Monolithic,integer optimal solution,optimal,6240.000000000001,1.1720000002533197,verification successful | matching objectives
+main,graph__15-1000-0.10-04_0,Quinton Benders,time limit exceeded,time_limit,8427.000000000002,3602.980110645294,verification successful | matching objectives
+main,graph__15-1000-0.10-04_0,Bounded Quinton Monolithic,integer optimal solution,optimal,6240.000000000001,0.6410000002942979,verification successful | matching objectives
+main,graph__15-1000-0.10-04_0,Bounded Quinton Benders,optimal solution,deviating_objective,6264.000000000001,710.9453315734863,verification successful | matching objectives
+main,graph__15-1000-0.10-04_1,Bounded Monolithic,integer optimal solution,optimal,4486.0,2.2969999997876585,verification successful | matching objectives
+main,graph__15-1000-0.10-04_1,Bounded Benders,optimal solution,optimal,4485.999999999995,331.67713022232056,verification successful | matching objectives
+main,graph__15-1000-0.10-04_1,Quinton Monolithic,integer optimal solution,optimal,4486.0,1.375,verification successful | matching objectives
+main,graph__15-1000-0.10-04_1,Quinton Benders,time limit exceeded,time_limit,7003.000000000002,3604.6849393844604,verification successful | matching objectives
+main,graph__15-1000-0.10-04_1,Bounded Quinton Monolithic,integer optimal solution,optimal,4485.999999999979,1.125,verification successful | matching objectives
+main,graph__15-1000-0.10-04_1,Bounded Quinton Benders,time limit exceeded,time_limit,4568.999999999999,3600.096480846405,verification successful | matching objectives
+main,graph__15-1000-0.10-04_10,Bounded Monolithic,integer optimal solution,optimal,3512.999999999999,12.140000000130385,verification successful | matching objectives
+main,graph__15-1000-0.10-04_10,Bounded Benders,time limit exceeded,time_limit,3709.0000000000036,3600.2508692741394,verification successful | matching objectives
+main,graph__15-1000-0.10-04_10,Quinton Monolithic,"integer optimal, tolerance",constraint_violation,3518.49999999999,7.969000000040978,Channel constraint violation between a3 (34573-35390) and a6 (31871-32297) | matching objectives
+main,graph__15-1000-0.10-04_10,Quinton Benders,dual sub problem optimal with unscaled infeasibilities,solve_error,7823.999999999999,0.7337138652801514,Verification failed
+main,graph__15-1000-0.10-04_10,Bounded Quinton Monolithic,integer optimal solution,optimal,3513.0000000000005,2.9369999999180436,verification successful | matching objectives
+main,graph__15-1000-0.10-04_10,Bounded Quinton Benders,aux sub problem optimal with unscaled infeasibilities,solve_error,4354.0,372.9658489227295,Verification failed
+main,graph__15-1000-0.10-04_11,Bounded Monolithic,integer optimal solution,optimal,5983.0,0.9529999997466803,verification successful | matching objectives
+main,graph__15-1000-0.10-04_11,Bounded Benders,optimal solution,optimal,5982.999999999998,29.13297939300537,verification successful | matching objectives
+main,graph__15-1000-0.10-04_11,Quinton Monolithic,integer optimal solution,optimal,5983.000000000001,0.6089999997057021,verification successful | matching objectives
+main,graph__15-1000-0.10-04_11,Quinton Benders,time limit exceeded,time_limit,6533.0,3600.008144378662,verification successful | matching objectives
+main,graph__15-1000-0.10-04_11,Bounded Quinton Monolithic,integer optimal solution,optimal,5983.0,0.5780000002123415,verification successful | matching objectives
+main,graph__15-1000-0.10-04_11,Bounded Quinton Benders,optimal solution,optimal,5983.000000000001,76.33932852745056,verification successful | matching objectives
+main,graph__15-1000-0.10-04_12,Bounded Monolithic,integer optimal solution,optimal,6240.0,0.7820000001229346,verification successful | matching objectives
+main,graph__15-1000-0.10-04_12,Bounded Benders,optimal solution,optimal,6239.999999999994,142.86134481430054,verification successful | matching objectives
+main,graph__15-1000-0.10-04_12,Quinton Monolithic,integer optimal solution,optimal,6240.000000000003,0.7030000002123415,verification successful | matching objectives
+main,graph__15-1000-0.10-04_12,Quinton Benders,time limit exceeded,time_limit,7445.000000000003,3603.811194419861,verification successful | matching objectives
+main,graph__15-1000-0.10-04_12,Bounded Quinton Monolithic,"integer optimal, tolerance",deviating_objective,6246.000000000002,0.7349999998696148,verification successful | matching objectives
+main,graph__15-1000-0.10-04_12,Bounded Quinton Benders,optimal solution,optimal,6240.0,28.242366075515747,verification successful | matching objectives
+main,graph__15-1000-0.10-04_13,Bounded Monolithic,integer optimal solution,optimal,4890.0,1.1880000000819564,verification successful | matching objectives
+main,graph__15-1000-0.10-04_13,Bounded Benders,optimal solution,optimal,4889.999999999998,165.30962324142456,verification successful | matching objectives
+main,graph__15-1000-0.10-04_13,Quinton Monolithic,integer optimal solution,optimal,4889.999999999999,1.0320000001229346,verification successful | matching objectives
+main,graph__15-1000-0.10-04_13,Quinton Benders,time limit exceeded,time_limit,7474.000000000002,3605.9600377082825,verification successful | matching objectives
+main,graph__15-1000-0.10-04_13,Bounded Quinton Monolithic,integer optimal solution,optimal,4889.999999999995,0.703999999910593,verification successful | matching objectives
+main,graph__15-1000-0.10-04_13,Bounded Quinton Benders,aux sub problem optimal with unscaled infeasibilities,solve_error,5034.999999999999,325.8226149082184,Verification failed
+main,graph__15-1000-0.10-04_14,Bounded Monolithic,integer optimal solution,optimal,5998.0,1.875,verification successful | matching objectives
+main,graph__15-1000-0.10-04_14,Bounded Benders,optimal solution,optimal,5998.000000000006,58.13224267959595,verification successful | matching objectives
+main,graph__15-1000-0.10-04_14,Quinton Monolithic,integer optimal solution,optimal,5998.0,0.5779999997466803,verification successful | matching objectives
+main,graph__15-1000-0.10-04_14,Quinton Benders,aux sub problem optimal with unscaled infeasibilities,solve_error,7969.999703094377,4.031730890274048,verification successful | matching objectives
+main,graph__15-1000-0.10-04_14,Bounded Quinton Monolithic,integer optimal solution,optimal,5997.999999999998,0.6410000002942979,verification successful | matching objectives
+main,graph__15-1000-0.10-04_14,Bounded Quinton Benders,optimal solution,optimal,5998.0,959.2059478759766,verification successful | matching objectives
+main,graph__15-1000-0.10-04_15,Bounded Monolithic,integer optimal solution,optimal,2999.0,458.6410000002943,verification successful | matching objectives
+main,graph__15-1000-0.10-04_15,Bounded Benders,time limit exceeded,time_limit,3534.0000000000036,3601.427710533142,verification successful | matching objectives
+main,graph__15-1000-0.10-04_15,Quinton Monolithic,time limit exceeded,time_limit,2999.0,3600.032000000123,verification successful | matching objectives
+main,graph__15-1000-0.10-04_15,Quinton Benders,aux sub problem optimal with unscaled infeasibilities,solve_error,8775.0,8.35226035118103,Verification failed
+main,graph__15-1000-0.10-04_15,Bounded Quinton Monolithic,time limit exceeded,time_limit,2998.9999999999973,3600.0470000002533,verification successful | matching objectives
+main,graph__15-1000-0.10-04_15,Bounded Quinton Benders,time limit exceeded,time_limit,3434.9999999999995,3600.083817243576,verification successful | matching objectives
+main,graph__15-1000-0.10-04_16,Bounded Monolithic,integer optimal solution,optimal,4832.0,1.75,verification successful | matching objectives
+main,graph__15-1000-0.10-04_16,Bounded Benders,optimal solution,optimal,4832.0000000000055,943.4961068630219,verification successful | matching objectives
+main,graph__15-1000-0.10-04_16,Quinton Monolithic,integer optimal solution,optimal,4832.000000000001,2.891000000294298,verification successful | matching objectives
+main,graph__15-1000-0.10-04_16,Quinton Benders,aux sub problem infeasible,solve_error,7392.00044059756,1.230478048324585,Verification failed
+main,graph__15-1000-0.10-04_16,Bounded Quinton Monolithic,integer optimal solution,optimal,4831.999999999993,1.4529999997466803,verification successful | matching objectives
+main,graph__15-1000-0.10-04_16,Bounded Quinton Benders,optimal solution,optimal,4831.999999999999,2728.458585500717,verification successful | matching objectives
+main,graph__15-1000-0.10-04_17,Bounded Monolithic,integer optimal solution,optimal,6303.0,0.7339999997057021,verification successful | matching objectives
+main,graph__15-1000-0.10-04_17,Bounded Benders,optimal solution,optimal,6302.999999999993,149.85593795776367,verification successful | matching objectives
+main,graph__15-1000-0.10-04_17,Quinton Monolithic,integer optimal solution,optimal,6303.000000000001,0.6409999998286366,verification successful | matching objectives
+main,graph__15-1000-0.10-04_17,Quinton Benders,optimal solution,deviating_objective,6314.000000000001,1977.2405667304993,verification successful | matching objectives
+main,graph__15-1000-0.10-04_17,Bounded Quinton Monolithic,"integer optimal, tolerance",deviating_objective,6335.999999999998,0.7809999999590218,verification successful | matching objectives
+main,graph__15-1000-0.10-04_17,Bounded Quinton Benders,optimal solution,deviating_objective,6335.999999999999,44.80787134170532,verification successful | matching objectives
+main,graph__15-1000-0.10-04_18,Bounded Monolithic,integer optimal solution,optimal,3533.0,2.594000000040978,verification successful | matching objectives
+main,graph__15-1000-0.10-04_18,Bounded Benders,time limit exceeded,time_limit,3655.999999999998,3600.25230717659,verification successful | matching objectives
+main,graph__15-1000-0.10-04_18,Quinton Monolithic,integer optimal solution,optimal,3532.9999999999995,11.844000000040978,verification successful | matching objectives
+main,graph__15-1000-0.10-04_18,Quinton Benders,time limit exceeded,time_limit,6134.0,3605.531524181366,verification successful | matching objectives
+main,graph__15-1000-0.10-04_18,Bounded Quinton Monolithic,integer optimal solution,optimal,3533.0000000000005,2.405999999959022,verification successful | matching objectives
+main,graph__15-1000-0.10-04_18,Bounded Quinton Benders,time limit exceeded,time_limit,3790.9999999999995,3600.080989599228,verification successful | matching objectives
+main,graph__15-1000-0.10-04_19,Bounded Monolithic,integer optimal solution,optimal,3968.0,1.3130000000819564,verification successful | matching objectives
+main,graph__15-1000-0.10-04_19,Bounded Benders,optimal solution,optimal,3967.9999999999977,1249.6722738742828,verification successful | matching objectives
+main,graph__15-1000-0.10-04_19,Quinton Monolithic,integer optimal solution,optimal,3967.999999999997,1.7809999999590218,verification successful | matching objectives
+main,graph__15-1000-0.10-04_19,Quinton Benders,optimal solution,constraint_violation,7678.998086046556,1.8777227401733398,No-overlap constraint violation between a1 (4890-5626) and a11 (7678998085189-7678998086047) | matching objectives
+main,graph__15-1000-0.10-04_19,Bounded Quinton Monolithic,integer optimal solution,optimal,3968.0,2.844000000040978,verification successful | matching objectives
+main,graph__15-1000-0.10-04_19,Bounded Quinton Benders,time limit exceeded,time_limit,4057.9999999999995,3600.043171644211,verification successful | matching objectives
+main,graph__15-1000-0.10-04_2,Bounded Monolithic,integer optimal solution,optimal,4277.0,9.734000000171363,verification successful | matching objectives
+main,graph__15-1000-0.10-04_2,Bounded Benders,optimal solution,optimal,4277.000000000005,546.5891757011414,verification successful | matching objectives
+main,graph__15-1000-0.10-04_2,Quinton Monolithic,integer optimal solution,optimal,4276.999999999998,1.1869999999180436,verification successful | matching objectives
+main,graph__15-1000-0.10-04_2,Quinton Benders,time limit exceeded,time_limit,5756.0,3610.162529230118,verification successful | matching objectives
+main,graph__15-1000-0.10-04_2,Bounded Quinton Monolithic,integer optimal solution,optimal,4277.000000000001,5.45299999974668,verification successful | matching objectives
+main,graph__15-1000-0.10-04_2,Bounded Quinton Benders,time limit exceeded,time_limit,4632.0,3600.080607652664,verification successful | matching objectives
+main,graph__15-1000-0.10-04_3,Bounded Monolithic,integer optimal solution,optimal,4658.0,2.7659999998286366,verification successful | matching objectives
+main,graph__15-1000-0.10-04_3,Bounded Benders,optimal solution,optimal,4657.999999999997,207.0083258152008,verification successful | matching objectives
+main,graph__15-1000-0.10-04_3,Quinton Monolithic,integer optimal solution,optimal,4658.0,2.8909999998286366,verification successful | matching objectives
+main,graph__15-1000-0.10-04_3,Quinton Benders,aux sub problem optimal with unscaled infeasibilities,solve_error,7685.999999999998,0.7706568241119385,verification successful | matching objectives
+main,graph__15-1000-0.10-04_3,Bounded Quinton Monolithic,integer optimal solution,optimal,4657.999999999999,0.8599999998696148,verification successful | matching objectives
+main,graph__15-1000-0.10-04_3,Bounded Quinton Benders,optimal solution,optimal,4658.0,1213.9016752243042,verification successful | matching objectives
+main,graph__15-1000-0.10-04_4,Bounded Monolithic,integer optimal solution,optimal,3219.0,139.95300000021234,verification successful | matching objectives
+main,graph__15-1000-0.10-04_4,Bounded Benders,time limit exceeded,time_limit,3522.999999999999,3600.2358436584473,verification successful | matching objectives
+main,graph__15-1000-0.10-04_4,Quinton Monolithic,time limit exceeded,constraint_violation,3353.0,3608.186999999918,No-overlap constraint violation between a5 (7875-9053) and a3 (2346-3353) | matching objectives
+main,graph__15-1000-0.10-04_4,Quinton Benders,aux sub problem infeasible,solve_error,11007.000000000002,0.38977622985839844,verification successful | matching objectives
+main,graph__15-1000-0.10-04_4,Bounded Quinton Monolithic,time limit exceeded,constraint_violation,3236.5000000000014,3600.0470000002533,No-overlap constraint violation between a9 (3764-4704) and a8 (7940-8582) | matching objectives
+main,graph__15-1000-0.10-04_4,Bounded Quinton Benders,time limit exceeded,time_limit,4157.0,3600.0649333000183,verification successful | matching objectives
+main,graph__15-1000-0.10-04_5,Bounded Monolithic,integer optimal solution,optimal,3433.0,217.98400000017136,verification successful | matching objectives
+main,graph__15-1000-0.10-04_5,Bounded Benders,time limit exceeded,time_limit,3721.0,3601.3418278694153,verification successful | matching objectives
+main,graph__15-1000-0.10-04_5,Quinton Monolithic,time limit exceeded,time_limit,3433.0000000000005,3602.280999999959,verification successful | matching objectives
+main,graph__15-1000-0.10-04_5,Quinton Benders,time limit exceeded,time_limit,6641.0,3602.6866965293884,verification successful | matching objectives
+main,graph__15-1000-0.10-04_5,Bounded Quinton Monolithic,"integer optimal, tolerance",optimal,3433.0000000000005,1914.3589999997057,verification successful | matching objectives
+main,graph__15-1000-0.10-04_5,Bounded Quinton Benders,time limit exceeded,time_limit,3921.9999999999995,3600.068255186081,verification successful | matching objectives
+main,graph__15-1000-0.10-04_6,Bounded Monolithic,integer optimal solution,optimal,6241.0,1.0630000000819564,verification successful | matching objectives
+main,graph__15-1000-0.10-04_6,Bounded Benders,optimal solution,optimal,6241.000000000006,42.751956939697266,verification successful | matching objectives
+main,graph__15-1000-0.10-04_6,Quinton Monolithic,"integer optimal, tolerance",optimal,6240.999999999999,249.13999999966472,verification successful | matching objectives
+main,graph__15-1000-0.10-04_6,Quinton Benders,time limit exceeded,time_limit,7411.999999999998,3600.24533700943,verification successful | matching objectives
+main,graph__15-1000-0.10-04_6,Bounded Quinton Monolithic,integer optimal solution,optimal,6241.000000000001,2.3280000002123415,verification successful | matching objectives
+main,graph__15-1000-0.10-04_6,Bounded Quinton Benders,optimal solution,optimal,6240.999999999999,356.94289350509644,verification successful | matching objectives
+main,graph__15-1000-0.10-04_7,Bounded Monolithic,integer optimal solution,optimal,5298.0,1.4220000002533197,verification successful | matching objectives
+main,graph__15-1000-0.10-04_7,Bounded Benders,optimal solution,optimal,5297.9999999999945,246.31860041618347,verification successful | matching objectives
+main,graph__15-1000-0.10-04_7,Quinton Monolithic,integer optimal solution,optimal,5298.0,1.1409999998286366,verification successful | matching objectives
+main,graph__15-1000-0.10-04_7,Quinton Benders,time limit exceeded,time_limit,7806.0,3602.9703176021576,verification successful | matching objectives
+main,graph__15-1000-0.10-04_7,Bounded Quinton Monolithic,integer optimal solution,optimal,5298.0,0.8600000003352761,verification successful | matching objectives
+main,graph__15-1000-0.10-04_7,Bounded Quinton Benders,optimal solution,deviating_objective,5322.0,29.209469318389893,verification successful | matching objectives
+main,graph__15-1000-0.10-04_8,Bounded Monolithic,integer optimal solution,optimal,3387.0,10.0,verification successful | matching objectives
+main,graph__15-1000-0.10-04_8,Bounded Benders,time limit exceeded,time_limit,3506.999999999998,3600.257752418518,verification successful | matching objectives
+main,graph__15-1000-0.10-04_8,Quinton Monolithic,integer optimal solution,optimal,3387.0,16.311999999918044,verification successful | matching objectives
+main,graph__15-1000-0.10-04_8,Quinton Benders,dual sub problem optimal with unscaled infeasibilities,solve_error,9094.000722020457,1.4605507850646973,Verification failed
+main,graph__15-1000-0.10-04_8,Bounded Quinton Monolithic,integer optimal solution,optimal,3387.0000000000005,0.5149999996647239,verification successful | matching objectives
+main,graph__15-1000-0.10-04_8,Bounded Quinton Benders,time limit exceeded,time_limit,3675.0,3600.0330278873444,verification successful | matching objectives
+main,graph__15-1000-0.10-04_9,Bounded Monolithic,integer optimal solution,optimal,5570.999999999997,3.155999999959022,verification successful | matching objectives
+main,graph__15-1000-0.10-04_9,Bounded Benders,optimal solution,optimal,5570.9999999999945,595.0682418346405,verification successful | matching objectives
+main,graph__15-1000-0.10-04_9,Quinton Monolithic,integer optimal solution,optimal,5571.000000000001,1.0,verification successful | matching objectives
+main,graph__15-1000-0.10-04_9,Quinton Benders,time limit exceeded,time_limit,7268.0,3600.0082042217255,verification successful | matching objectives
+main,graph__15-1000-0.10-04_9,Bounded Quinton Monolithic,integer optimal solution,optimal,5571.000000000001,0.375,verification successful | matching objectives
+main,graph__15-1000-0.10-04_9,Bounded Quinton Benders,time limit exceeded,time_limit,5625.999999999999,3600.048463821411,verification successful | matching objectives
+scaling,graph__30-1000-0.10-08_0,Bounded Monolithic,integer optimal solution,optimal,7000.0,707.0159999998286,
+scaling,graph__30-1000-0.10-08_0,Bounded Benders,time limit exceeded,time_limit,8677.0,3603.8132853507996,
+scaling,graph__30-1000-0.10-08_1,Bounded Monolithic,integer optimal solution,optimal,4314.5,177.01599999982864,
+scaling,graph__30-1000-0.10-08_1,Bounded Benders,time limit exceeded,time_limit,6492.0,3604.001676082611,
+scaling,graph__30-1000-0.10-08_2,Bounded Monolithic,integer optimal solution,optimal,4261.0,887.7649999996647,
+scaling,graph__30-1000-0.10-08_2,Bounded Benders,time limit exceeded,time_limit,8362.0,3605.4157741069794,
+scaling,graph__30-1000-0.10-08_3,Bounded Monolithic,integer optimal solution,optimal,6514.0,84.0460000000894,
+scaling,graph__30-1000-0.10-08_3,Bounded Benders,time limit exceeded,time_limit,8375.0,3609.242940187454,
+scaling,graph__30-1000-0.10-08_4,Bounded Monolithic,integer optimal solution,optimal,4092.999999999987,239.60900000017136,
+scaling,graph__30-1000-0.10-08_4,Bounded Benders,time limit exceeded,time_limit,5421.0,3604.195164203644,
+scaling,graph__30-1000-0.10-16_0,Bounded Monolithic,integer optimal solution,optimal,5262.0,132.43699999991804,
+scaling,graph__30-1000-0.10-16_0,Bounded Benders,time limit exceeded,time_limit,7124.0,3603.6467940807343,
+scaling,graph__30-1000-0.10-16_1,Bounded Monolithic,integer optimal solution,optimal,5459.999999999999,158.0789999999106,
+scaling,graph__30-1000-0.10-16_1,Bounded Benders,time limit exceeded,time_limit,9178.0,3605.6462247371674,
+scaling,graph__30-1000-0.10-16_2,Bounded Monolithic,integer optimal solution,optimal,5098.0,37.95300000000134,
+scaling,graph__30-1000-0.10-16_2,Bounded Benders,optimal solution,optimal,5098.0,1933.0263175964355,
+scaling,graph__30-1000-0.10-16_3,Bounded Monolithic,integer optimal solution,optimal,5481.0,27.968000000000757,
+scaling,graph__30-1000-0.10-16_3,Bounded Benders,optimal solution,optimal,5481.0,3565.2563087940216,
+scaling,graph__30-1000-0.10-16_4,Bounded Monolithic,integer optimal solution,optimal,2715.6666666666665,1274.5160000000033,
+scaling,graph__30-1000-0.10-16_4,Bounded Benders,time limit exceeded,time_limit,6663.0,3620.60933470726,
