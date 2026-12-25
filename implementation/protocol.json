@@ -1,0 +1,17 @@
+{
+  "release": "1.0.2",
+  "threads": 1,
+  "slots": 4,
+  "master_gap": 0,
+  "mip_gap": 1e-06,
+  "absolute_mip_gap": 0,
+  "benders_epsilon": 1e-09,
+  "master_screen": 1e-06,
+  "validation": 1e-06,
+  "recovery_seconds": 10,
+  "max_iterations": 1000000,
+  "python_hash_seed": 0,
+  "cplex_seed": "default",
+  "official_seconds": 3600,
+  "pilot_seconds": 30
+}

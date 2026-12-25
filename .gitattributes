@@ -1,0 +1,11 @@
+# The campaign checks exact file bytes, including mixed line endings.
+/implementation/** -text
+/analysis_data/*.csv -text
+*.ipynb -text
+*.pdf binary
+*.docx binary
+*.pptx binary
+/.gitattributes text eol=lf
+/.gitignore text eol=lf
+/README.md text eol=lf
+/requirements.txt text eol=lf

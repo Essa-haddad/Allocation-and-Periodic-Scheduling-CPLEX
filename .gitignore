@@ -1,0 +1,42 @@
+# Notebook, Python and local environments
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+venv/
+env/
+.conda/
+.python-version
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+*.bak
+
+# Local campaign output
+/implementation/results/
+/results/
+*.log
+*.sqlite*
+*.db
+*.zip
+*_Review/
+*_Draft.*
+*_Clean.ipynb
+
+# Secrets and licensed software
+.env
+.env.*
+*.lic
+*.ilm
+access.ilm
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*.json
+secrets*.json
+cplex_studio*/

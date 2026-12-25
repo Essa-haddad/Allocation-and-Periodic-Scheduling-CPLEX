@@ -1,0 +1,10 @@
+# Reference Windows environment. Licensed CPLEX 22.2.0.0 must already be installed.
+# Python 3.11.17
+docplex==2.32.264
+psutil==7.2.2
+interruptingcow==0.8
+matplotlib==3.11.2
+pandas==3.1.2
+numpy==2.4.6
+fonttools==4.69.1
+six==1.17.0
