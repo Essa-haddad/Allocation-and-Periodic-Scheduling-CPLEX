@@ -7,7 +7,7 @@ The master minimizes the repetition period. Phase 4 adds a workload inequality p
 - `APSP_Phase_4.ipynb` contains the mathematical explanation, source excerpts and saved figures.
 - `analysis_data/reviewed_records.csv` contains 120 Phase 3 baseline and 360 official Phase 4 outcomes. `exact_witness.csv` supplies the schedule at 4,740 that contradicts the Workload claim of 4,745.5.
 - `analysis_data/sensitivity_records.jsonl` contains all 38 Phase 4 retries and six comparable Phase 3 retries. Each line includes the source reference, graph, method, original owner, execution worker, settings, bounds and schedule.
-- `APSP_Phase_4_Report.docx` and `.pdf` are the editable report and its export. `APSP_Presentation.pptx` is the editable slide deck.
+- `APSP_Phase_4_Report.docx` and `.pdf` are the editable report and its export. `APSP_Presentation_E.pptx` is the editable slide deck.
 
 From this folder, use Python 3.11 in a separate analysis environment.
 
